@@ -1,0 +1,11 @@
+/* Il cambio lingua di VitePress porterebbe a pagine che non esistono (le sezioni hanno nomi diversi): c'è il nostro. */
+.VPNavBarTranslations,
+.VPNavScreenTranslations {
+  display: none;
+}
+
+/* I disegni sono piccoli (64×64): si mostrano più grandi, senza sfocare */
+.vp-doc img[src$='.svg'] {
+  width: 128px;
+  height: 128px;
+}

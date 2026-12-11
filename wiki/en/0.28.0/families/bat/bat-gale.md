@@ -1,0 +1,63 @@
+# Gale Bat
+
+![Gale Bat](/sprites/0.28.0/bat-gale.svg)
+
+*Carries a small storm with it.*
+
+- **Family**: [Bat](/en/0.28.0/families/bat/)
+- **Stage**: 3
+- **Max level**: 20
+
+## Stats (level 1)
+
+Battle values at level 1, with the stage scale and the passive applied.
+
+| Stat | Value |
+| --- | --- |
+| hp | 1,350 |
+| attack | 550 |
+| defense | 150 |
+| magic attack | 550 |
+| magic defense | 150 |
+| physical dodge | 12 |
+| magic dodge | 12 |
+| speed | 20 |
+| movement | 4 |
+
+## Resistances
+
+Multiplier on damage taken: below 1 resists, above 1 is weak.
+
+| Physical | Fire | Ice | Wind | Poison |
+| --- | --- | --- | --- | --- |
+| ×1 | ×1.25 | ×1 | ×1 | ×1 |
+
+## Passive
+
+[Voice of the Storm](/en/0.28.0/passives#storm-voice) — Wind damage +15%. (wind damage dealt +15%)
+
+## Moves
+
+| Name | Type | Power | Recharge | Range | Area | Targets | Effect |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Wind Shriek](/en/0.28.0/moves#shriek) | Wind attack | 0.9 | 1.1 | 3 | one tile | enemies | delays: wait +40% for 2 turns |
+| [Cyclone](/en/0.28.0/moves#cyclone) | Wind attack | 1.1 | 1.4 | 3 | cross (radius 1) | enemies | — |
+
+### Moves from earlier forms
+
+| Name | Type | Power | Recharge | Range | Area | Targets | Effect |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Bite](/en/0.28.0/moves#bite) | Physical attack | 1.1 | 0.9 | 1 | one tile | enemies | — |
+| [Screech](/en/0.28.0/moves#screech) | Physical attack | 0.8 | 0.9 | 2 | one tile | enemies | — |
+
+## How to unlock
+
+- Evolution of [Shrieking Bat](/en/0.28.0/families/bat/bat-shrieker): ranged hits ≥ 6, wind damage dealt ≥ 20, level ≥ 5
+
+## Evolves into
+
+- [Giant Bat](/en/0.28.0/families/bat/bat-giant) (ranged hits ≥ 12, wind damage dealt ≥ 60, level ≥ 10)
+
+## Where it appears
+
+Does not appear among the enemies.
