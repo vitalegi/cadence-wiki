@@ -82,7 +82,7 @@
 
 - **Board**: 5×5
 - **Recommended team**: stage 4, level 7
-- **Enemies**: [Matriarch](/en/0.28.0/families/spider/spider-matriarch) (level 7), [Chitin Bulwark](/en/0.28.0/families/spider/spider-juggernaut) (level 7), [Goblin Warlock](/en/0.28.0/families/goblin/goblin-warlock) (level 7), [Incandescent Slime](/en/0.28.0/families/slime/slime-incandescent) (level 7)
+- **Enemies**: [Matriarch](/en/0.28.0/families/spider/spider-matriarch) (level 5), [Chitin Bulwark](/en/0.28.0/families/spider/spider-juggernaut) (level 5), [Goblin Warlock](/en/0.28.0/families/goblin/goblin-warlock) (level 4), [Incandescent Slime](/en/0.28.0/families/slime/slime-incandescent) (level 4)
 - **Experience**: 100
 
 ## Floor 13 {#floor-13}
@@ -97,7 +97,7 @@
 
 - **Board**: 5×5
 - **Recommended team**: stage 4, level 8
-- **Enemies**: [Rime Eye](/en/0.28.0/families/eye/eye-rime) ×2 (level 10), [Beholder](/en/0.28.0/families/eye/eye-beholder) (level 10), [Cursed Eye](/en/0.28.0/families/eye/eye-cursed) (level 10)
+- **Enemies**: [Rime Eye](/en/0.28.0/families/eye/eye-rime) ×2 (level 8), [Beholder](/en/0.28.0/families/eye/eye-beholder) (level 8), [Cursed Eye](/en/0.28.0/families/eye/eye-cursed) (level 8)
 - **Reward**: [Eyeball](/en/0.28.0/families/eye/eye)
 - **Experience**: 110
 

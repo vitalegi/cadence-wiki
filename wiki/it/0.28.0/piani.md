@@ -82,7 +82,7 @@
 
 - **Scacchiera**: 5×5
 - **Squadra consigliata**: stadio 4, livello 7
-- **Nemici**: [Matriarca](/it/0.28.0/famiglie/spider/spider-matriarch) (livello 7), [Baluardo di chitina](/it/0.28.0/famiglie/spider/spider-juggernaut) (livello 7), [Goblin stregone](/it/0.28.0/famiglie/goblin/goblin-warlock) (livello 7), [Slime incandescente](/it/0.28.0/famiglie/slime/slime-incandescent) (livello 7)
+- **Nemici**: [Matriarca](/it/0.28.0/famiglie/spider/spider-matriarch) (livello 5), [Baluardo di chitina](/it/0.28.0/famiglie/spider/spider-juggernaut) (livello 5), [Goblin stregone](/it/0.28.0/famiglie/goblin/goblin-warlock) (livello 4), [Slime incandescente](/it/0.28.0/famiglie/slime/slime-incandescent) (livello 4)
 - **Esperienza**: 100
 
 ## Piano 13 {#floor-13}
@@ -97,7 +97,7 @@
 
 - **Scacchiera**: 5×5
 - **Squadra consigliata**: stadio 4, livello 8
-- **Nemici**: [Occhio del gelo](/it/0.28.0/famiglie/eye/eye-rime) ×2 (livello 10), [Beholder](/it/0.28.0/famiglie/eye/eye-beholder) (livello 10), [Occhio maledetto](/it/0.28.0/famiglie/eye/eye-cursed) (livello 10)
+- **Nemici**: [Occhio del gelo](/it/0.28.0/famiglie/eye/eye-rime) ×2 (livello 8), [Beholder](/it/0.28.0/famiglie/eye/eye-beholder) (livello 8), [Occhio maledetto](/it/0.28.0/famiglie/eye/eye-cursed) (livello 8)
 - **Ricompensa**: [Globo oculare](/it/0.28.0/famiglie/eye/eye)
 - **Esperienza**: 110
 

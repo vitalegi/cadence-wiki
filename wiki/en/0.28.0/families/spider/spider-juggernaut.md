@@ -56,4 +56,4 @@ Multiplier on damage taken: below 1 resists, above 1 is weak.
 ## Where it appears
 
 - [Floor 11](/en/0.28.0/floors#floor-11) — level 10
-- [Floor 12](/en/0.28.0/floors#floor-12) — level 7
+- [Floor 12](/en/0.28.0/floors#floor-12) — level 5
