@@ -1,0 +1,63 @@
+# Orc Warden
+
+![Orc Warden](/sprites/0.29.2/orc-warden.svg)
+
+*Plants itself in front of the others and doesn't budge.*
+
+- **Family**: [Orclet](/en/0.29.2/families/orc/)
+- **Stage**: 2
+- **Max level**: 15
+
+## Stats (level 1)
+
+Battle values at level 1, with the stage scale and the passive applied.
+
+| Stat | Value |
+| --- | --- |
+| hp | 500 |
+| attack | 85 |
+| defense | 90 |
+| magic attack | 85 |
+| magic defense | 90 |
+| physical dodge | 5 |
+| magic dodge | 5 |
+| speed | 9 |
+| movement | 2 |
+
+## Resistances
+
+Multiplier on damage taken: below 1 resists, above 1 is weak.
+
+| Physical | Fire | Ice | Wind | Poison |
+| --- | --- | --- | --- | --- |
+| ×1 | ×1 | ×1 | ×1 | ×1 |
+
+## Passive
+
+[Stone Skin](/en/0.29.2/passives#stone-skin) — Physical damage taken −10%. (physical damage taken −10%)
+
+## Moves
+
+| Name | Type | Power | Recharge | Range | Area | Targets | Effect |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Shield Bash](/en/0.29.2/moves#shield-bash) | Physical attack | 1.2 | 1 | 1 | one tile | enemies | — |
+| [Rock Throw](/en/0.29.2/moves#rock-throw) | Physical attack | 0.8 | 0.9 | 2 | one tile | enemies | — |
+
+### Moves from earlier forms
+
+| Name | Type | Power | Recharge | Range | Area | Targets | Effect |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Club](/en/0.29.2/moves#club) | Physical attack | 1.2 | 1 | 1 | one tile | enemies | — |
+
+## How to unlock
+
+- Evolution of [Orclet](/en/0.29.2/families/orc/orc): hits taken ≥ 5, physical damage taken ≥ 40, level ≥ 3
+
+## Evolves into
+
+- [Regenerating Orc](/en/0.29.2/families/orc/orc-regen) (melee hits ≥ 6, hits taken ≥ 10, level ≥ 5)
+- [Orc Bulwark](/en/0.29.2/families/orc/orc-bulwark) (hits taken ≥ 10, physical damage taken ≥ 120, level ≥ 5)
+
+## Where it appears
+
+Does not appear among the enemies.
