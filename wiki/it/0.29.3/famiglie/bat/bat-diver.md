@@ -1,0 +1,63 @@
+# Pipistrello picchiatore
+
+![Pipistrello picchiatore](/sprites/0.29.3/bat-diver.svg)
+
+*Cala dall'alto: il bersaglio vede solo l'ombra.*
+
+- **Famiglia**: [Pipistrello](/it/0.29.3/famiglie/bat/)
+- **Stadio**: 2
+- **Livello massimo**: 15
+
+## Statistiche (livello 1)
+
+Valori da battaglia a livello 1, con la scala dello stadio e la passiva applicate.
+
+| Statistica | Valore |
+| --- | --- |
+| hp | 240 |
+| attacco | 80 |
+| difesa | 30 |
+| attacco magico | 80 |
+| difesa magica | 30 |
+| schivata fisica | 13 |
+| schivata magica | 13 |
+| velocità | 23,76 |
+| movimento | 5 |
+
+## Resistenze
+
+Moltiplicatore del danno subito: sotto 1 resiste, sopra 1 è debole.
+
+| Fisico | Fuoco | Ghiaccio | Vento | Veleno |
+| --- | --- | --- | --- | --- |
+| ×1 | ×1,25 | ×1 | ×1 | ×1 |
+
+## Passiva
+
+[Battito d'ali](/it/0.29.3/passive#wing-beat) — Velocità +8%: ali rapide e silenziose. (velocità +8%)
+
+## Mosse
+
+| Nome | Tipo | Potenza | Ricarica | Portata | Area | Bersagli | Effetto |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Picchiata](/it/0.29.3/mosse#swoop) | Attacco fisico | 1,5 | 1 | 1 | una casella | nemici | — |
+| [Stridio](/it/0.29.3/mosse#screech) | Attacco fisico | 0,8 | 0,9 | 2 | una casella | nemici | — |
+
+### Mosse delle forme precedenti
+
+| Nome | Tipo | Potenza | Ricarica | Portata | Area | Bersagli | Effetto |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Morso](/it/0.29.3/mosse#bite) | Attacco fisico | 1,1 | 0,9 | 1 | una casella | nemici | — |
+
+## Come si sblocca
+
+- Evoluzione di [Pipistrello](/it/0.29.3/famiglie/bat/bat): colpi in mischia ≥ 5, passi ≥ 9, livello ≥ 3
+
+## Evolve in
+
+- [Incursore notturno](/it/0.29.3/famiglie/bat/bat-raider) (colpi in mischia ≥ 8, ko ≥ 2, livello ≥ 5)
+- [Succhiasangue](/it/0.29.3/famiglie/bat/bat-leech) (colpi in mischia ≥ 10, colpi subiti ≥ 3, livello ≥ 5)
+
+## Dove compare
+
+Non compare tra i nemici.

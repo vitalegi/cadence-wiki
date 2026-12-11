@@ -1,0 +1,65 @@
+# Capitano orco
+
+![Capitano orco](/sprites/0.29.3/orc-captain.svg)
+
+*Dà ordini che gli altri eseguono per paura, e per fame.*
+
+- **Famiglia**: [Orchetto](/it/0.29.3/famiglie/orc/)
+- **Stadio**: 3
+- **Livello massimo**: 20
+
+## Statistiche (livello 1)
+
+Valori da battaglia a livello 1, con la scala dello stadio e la passiva applicate.
+
+| Statistica | Valore |
+| --- | --- |
+| hp | 2600 |
+| attacco | 550 |
+| difesa | 375 |
+| attacco magico | 550 |
+| difesa magica | 375 |
+| schivata fisica | 6 |
+| schivata magica | 6 |
+| velocità | 10 |
+| movimento | 2 |
+
+## Resistenze
+
+Moltiplicatore del danno subito: sotto 1 resiste, sopra 1 è debole.
+
+| Fisico | Fuoco | Ghiaccio | Vento | Veleno |
+| --- | --- | --- | --- | --- |
+| ×1 | ×1 | ×1 | ×1 | ×1 |
+
+## Passiva
+
+[Comando](/it/0.29.3/passive#command) — Gli alleati vicini infliggono +10% di danno. (attacco +10% agli alleati adiacenti)
+
+## Mosse
+
+| Nome | Tipo | Potenza | Ricarica | Portata | Area | Bersagli | Effetto |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Colpo del comando](/it/0.29.3/mosse#command-strike) | Attacco fisico | 1,6 | 1,2 | 1 | una casella | nemici | — |
+| [Masso](/it/0.29.3/mosse#boulder) | Attacco fisico | 1 | 1,1 | 3 | una casella | nemici | — |
+
+### Mosse delle forme precedenti
+
+| Nome | Tipo | Potenza | Ricarica | Portata | Area | Bersagli | Effetto |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Colpo di tamburo](/it/0.29.3/mosse#drum-blow) | Attacco fisico | 1,3 | 1 | 1 | una casella | nemici | — |
+| [Clava](/it/0.29.3/mosse#club) | Attacco fisico | 1,2 | 1 | 1 | una casella | nemici | — |
+| [Lancio di sasso](/it/0.29.3/mosse#rock-throw) | Attacco fisico | 0,8 | 0,9 | 2 | una casella | nemici | — |
+
+## Come si sblocca
+
+- Evoluzione di [Orco araldo](/it/0.29.3/famiglie/orc/orc-chanter): colpi a distanza ≥ 8, turni passati ≥ 5, livello ≥ 5
+
+## Evolve in
+
+- [Signore della guerra](/it/0.29.3/famiglie/orc/orc-warlord) (ko ≥ 4, turni passati ≥ 10, livello ≥ 10)
+- [Ogre](/it/0.29.3/famiglie/orc/orc-ogre) (colpi subiti ≥ 14, turni passati ≥ 8, livello ≥ 10)
+
+## Dove compare
+
+Non compare tra i nemici.
