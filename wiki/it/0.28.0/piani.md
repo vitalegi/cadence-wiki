@@ -40,14 +40,14 @@
 
 - **Scacchiera**: 5×5
 - **Squadra consigliata**: stadio 3, livello 2
-- **Nemici**: [Ragno velenoso](/it/0.28.0/famiglie/spider/spider-venomous) (livello 3), [Slime geyser](/it/0.28.0/famiglie/slime/slime-geyser) (livello 3), [Goblin campione](/it/0.28.0/famiglie/goblin/goblin-champion) (livello 2), [Ragno velenoso](/it/0.28.0/famiglie/spider/spider-venomous) (livello 2)
+- **Nemici**: [Ragno velenoso](/it/0.28.0/famiglie/spider/spider-venomous) (livello 2), [Slime geyser](/it/0.28.0/famiglie/slime/slime-geyser) (livello 3), [Goblin campione](/it/0.28.0/famiglie/goblin/goblin-champion) (livello 1)
 - **Esperienza**: 55
 
 ## Piano 7 {#floor-7}
 
 - **Scacchiera**: 5×5
 - **Squadra consigliata**: stadio 3, livello 2
-- **Nemici**: [Goblin arcimago](/it/0.28.0/famiglie/goblin/goblin-archmage) (livello 3), [Slime magmatico](/it/0.28.0/famiglie/slime/slime-magma) (livello 3), [Goblin campione](/it/0.28.0/famiglie/goblin/goblin-champion) (livello 2)
+- **Nemici**: [Goblin arcimago](/it/0.28.0/famiglie/goblin/goblin-archmage) (livello 1), [Slime magmatico](/it/0.28.0/famiglie/slime/slime-magma) (livello 3), [Goblin campione](/it/0.28.0/famiglie/goblin/goblin-champion) (livello 1)
 - **Esperienza**: 60
 
 ## Piano 8 {#floor-8}
@@ -75,7 +75,7 @@
 
 - **Scacchiera**: 5×5
 - **Squadra consigliata**: stadio 4, livello 8
-- **Nemici**: [Fantasma](/it/0.28.0/famiglie/spider/spider-phantom) (livello 7), [Slime titano](/it/0.28.0/famiglie/slime/slime-juggernaut) (livello 7), [Goblin berserker](/it/0.28.0/famiglie/goblin/goblin-berserker) (livello 7), [Baluardo di chitina](/it/0.28.0/famiglie/spider/spider-juggernaut) (livello 7)
+- **Nemici**: [Fantasma](/it/0.28.0/famiglie/spider/spider-phantom) (livello 10), [Slime titano](/it/0.28.0/famiglie/slime/slime-juggernaut) (livello 10), [Goblin berserker](/it/0.28.0/famiglie/goblin/goblin-berserker) (livello 10), [Baluardo di chitina](/it/0.28.0/famiglie/spider/spider-juggernaut) (livello 10)
 - **Esperienza**: 85
 
 ## Piano 12 {#floor-12}

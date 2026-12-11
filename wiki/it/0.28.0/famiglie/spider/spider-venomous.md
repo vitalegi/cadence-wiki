@@ -69,6 +69,6 @@ Moltiplicatore del danno subito: sotto 1 resiste, sopra 1 è debole.
 ## Dove compare
 
 - [Piano 5](/it/0.28.0/piani#floor-5) — livello 1
-- [Piano 6](/it/0.28.0/piani#floor-6) — livello 3, 2
+- [Piano 6](/it/0.28.0/piani#floor-6) — livello 2
 - [Piano 8](/it/0.28.0/piani#floor-8) — livello 4
 - [Piano 10](/it/0.28.0/piani#floor-10) — livello 4

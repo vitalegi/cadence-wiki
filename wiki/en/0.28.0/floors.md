@@ -40,14 +40,14 @@
 
 - **Board**: 5×5
 - **Recommended team**: stage 3, level 2
-- **Enemies**: [Venomous Spider](/en/0.28.0/families/spider/spider-venomous) (level 3), [Geyser Slime](/en/0.28.0/families/slime/slime-geyser) (level 3), [Goblin Champion](/en/0.28.0/families/goblin/goblin-champion) (level 2), [Venomous Spider](/en/0.28.0/families/spider/spider-venomous) (level 2)
+- **Enemies**: [Venomous Spider](/en/0.28.0/families/spider/spider-venomous) (level 2), [Geyser Slime](/en/0.28.0/families/slime/slime-geyser) (level 3), [Goblin Champion](/en/0.28.0/families/goblin/goblin-champion) (level 1)
 - **Experience**: 55
 
 ## Floor 7 {#floor-7}
 
 - **Board**: 5×5
 - **Recommended team**: stage 3, level 2
-- **Enemies**: [Goblin Archmage](/en/0.28.0/families/goblin/goblin-archmage) (level 3), [Magma Slime](/en/0.28.0/families/slime/slime-magma) (level 3), [Goblin Champion](/en/0.28.0/families/goblin/goblin-champion) (level 2)
+- **Enemies**: [Goblin Archmage](/en/0.28.0/families/goblin/goblin-archmage) (level 1), [Magma Slime](/en/0.28.0/families/slime/slime-magma) (level 3), [Goblin Champion](/en/0.28.0/families/goblin/goblin-champion) (level 1)
 - **Experience**: 60
 
 ## Floor 8 {#floor-8}
@@ -75,7 +75,7 @@
 
 - **Board**: 5×5
 - **Recommended team**: stage 4, level 8
-- **Enemies**: [Phantom](/en/0.28.0/families/spider/spider-phantom) (level 7), [Titan Slime](/en/0.28.0/families/slime/slime-juggernaut) (level 7), [Goblin Berserker](/en/0.28.0/families/goblin/goblin-berserker) (level 7), [Chitin Bulwark](/en/0.28.0/families/spider/spider-juggernaut) (level 7)
+- **Enemies**: [Phantom](/en/0.28.0/families/spider/spider-phantom) (level 10), [Titan Slime](/en/0.28.0/families/slime/slime-juggernaut) (level 10), [Goblin Berserker](/en/0.28.0/families/goblin/goblin-berserker) (level 10), [Chitin Bulwark](/en/0.28.0/families/spider/spider-juggernaut) (level 10)
 - **Experience**: 85
 
 ## Floor 12 {#floor-12}
