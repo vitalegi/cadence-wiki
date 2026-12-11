@@ -1,0 +1,773 @@
+# Moves
+
+## Slam {#slam}
+
+- **Type**: Physical attack
+- **Power**: 1.3
+- **Recharge**: 1
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Slime](/en/0.29.6/families/slime/slime), [Colossus Slime](/en/0.29.6/families/slime/slime-colossus), [Acid Slime](/en/0.29.6/families/slime/slime-acid), [Bulwark Slime](/en/0.29.6/families/slime/slime-bulwark), [Corrosive Slime](/en/0.29.6/families/slime/slime-corrosive), [Geyser Slime](/en/0.29.6/families/slime/slime-geyser), [Magma Slime](/en/0.29.6/families/slime/slime-magma), [Incandescent Slime](/en/0.29.6/families/slime/slime-incandescent)
+
+## Acid {#acid}
+
+- **Type**: Poison attack
+- **Power**: 1.7
+- **Recharge**: 1.2
+- **Range**: 2
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: poisons: 8% of HP per turn for 3 turns
+- **Forms**: [Acid Slime](/en/0.29.6/families/slime/slime-acid)
+
+## Bite {#bite}
+
+- **Type**: Physical attack
+- **Power**: 1.1
+- **Recharge**: 0.9
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Spider](/en/0.29.6/families/spider/spider), [Weaver Spider](/en/0.29.6/families/spider/spider-weaver), [Armored Spider](/en/0.29.6/families/spider/spider-armored), [Ambusher Spider](/en/0.29.6/families/spider/spider-ambusher), [Venomous Spider](/en/0.29.6/families/spider/spider-venomous), [Fortress Spider](/en/0.29.6/families/spider/spider-fortress), [Chitin Bulwark](/en/0.29.6/families/spider/spider-juggernaut), [Bat](/en/0.29.6/families/bat/bat), [Shrieking Bat](/en/0.29.6/families/bat/bat-shrieker), [Leathery Bat](/en/0.29.6/families/bat/bat-leathery), [Bloodsucker](/en/0.29.6/families/bat/bat-leech)
+
+## Venom {#venom}
+
+- **Type**: Poison attack
+- **Power**: 0.9
+- **Recharge**: 1.2
+- **Range**: 2
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: poisons: 10% of HP per turn for 3 turns
+- **Forms**: [Weaver Spider](/en/0.29.6/families/spider/spider-weaver)
+
+## Stab {#stab}
+
+- **Type**: Physical attack
+- **Power**: 1
+- **Recharge**: 0.8
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Goblin](/en/0.29.6/families/goblin/goblin), [Goblin Archer](/en/0.29.6/families/goblin/goblin-archer), [Goblin Warrior](/en/0.29.6/families/goblin/goblin-warrior), [Goblin Champion](/en/0.29.6/families/goblin/goblin-champion), [Eyeball](/en/0.29.6/families/eye/eye), [Burning Eye](/en/0.29.6/families/eye/eye-flame), [Frost Eye](/en/0.29.6/families/eye/eye-frost), [Hexing Eye](/en/0.29.6/families/eye/eye-hex), [Blazing Eye](/en/0.29.6/families/eye/eye-blaze), [Glacier Eye](/en/0.29.6/families/eye/eye-glacier), [Jinxing Eye](/en/0.29.6/families/eye/eye-hexer), [Seer Eye](/en/0.29.6/families/eye/eye-seer), [Beholder](/en/0.29.6/families/eye/eye-beholder), [Rime Eye](/en/0.29.6/families/eye/eye-rime), [Cursed Eye](/en/0.29.6/families/eye/eye-cursed)
+
+## Firebolt {#firebolt}
+
+- **Type**: Fire attack
+- **Power**: 1.3
+- **Recharge**: 1.1
+- **Range**: 2
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Goblin](/en/0.29.6/families/goblin/goblin), [Goblin Pyromancer](/en/0.29.6/families/goblin/goblin-pyromancer), [Goblin Warrior](/en/0.29.6/families/goblin/goblin-warrior), [Goblin Archmage](/en/0.29.6/families/goblin/goblin-archmage), [Goblin Champion](/en/0.29.6/families/goblin/goblin-champion), [Goblin Berserker](/en/0.29.6/families/goblin/goblin-berserker), [Goblin Warlock](/en/0.29.6/families/goblin/goblin-warlock), [Goblin Warlord](/en/0.29.6/families/goblin/goblin-warlord)
+
+## Fireball {#fireball}
+
+- **Type**: Fire attack
+- **Power**: 1
+- **Recharge**: 1.5
+- **Range**: 3
+- **Area**: cross (radius 1)
+- **Targets**: everyone
+- **Forms**: [Goblin Pyromancer](/en/0.29.6/families/goblin/goblin-pyromancer), [Goblin Sharpshooter](/en/0.29.6/families/goblin/goblin-sharpshooter), [Goblin Warlock](/en/0.29.6/families/goblin/goblin-warlock)
+
+## Web {#web}
+
+- **Type**: Physical attack
+- **Power**: 0.8
+- **Recharge**: 0.9
+- **Range**: 2
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Spider](/en/0.29.6/families/spider/spider), [Hunter Spider](/en/0.29.6/families/spider/spider-hunter), [Armored Spider](/en/0.29.6/families/spider/spider-armored), [Predator Spider](/en/0.29.6/families/spider/spider-predator), [Fortress Spider](/en/0.29.6/families/spider/spider-fortress), [Chitin Bulwark](/en/0.29.6/families/spider/spider-juggernaut)
+
+## Spit {#spit}
+
+- **Type**: Physical attack
+- **Power**: 0.9
+- **Recharge**: 1
+- **Range**: 2
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Slime](/en/0.29.6/families/slime/slime), [Colossus Slime](/en/0.29.6/families/slime/slime-colossus), [Devourer Slime](/en/0.29.6/families/slime/slime-devourer), [Bulwark Slime](/en/0.29.6/families/slime/slime-bulwark), [Titan Slime](/en/0.29.6/families/slime/slime-juggernaut), [Ravager Slime](/en/0.29.6/families/slime/slime-ravager), [Crusher Slime](/en/0.29.6/families/slime/slime-crusher)
+
+## Quick Bite {#fast-bite}
+
+- **Type**: Physical attack
+- **Power**: 1.2
+- **Recharge**: 0.7
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Hunter Spider](/en/0.29.6/families/spider/spider-hunter), [Phantom](/en/0.29.6/families/spider/spider-phantom)
+
+## Long Web {#long-web}
+
+- **Type**: Physical attack
+- **Power**: 0.9
+- **Recharge**: 1
+- **Range**: 3
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Weaver Spider](/en/0.29.6/families/spider/spider-weaver), [Venomous Spider](/en/0.29.6/families/spider/spider-venomous), [Matriarch](/en/0.29.6/families/spider/spider-matriarch)
+
+## Ambush {#ambush}
+
+- **Type**: Physical attack
+- **Power**: 2.2
+- **Recharge**: 1.8
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Ambusher Spider](/en/0.29.6/families/spider/spider-ambusher)
+
+## Heavy Slam {#heavy-slam}
+
+- **Type**: Physical attack
+- **Power**: 1.8
+- **Recharge**: 1.3
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Devourer Slime](/en/0.29.6/families/slime/slime-devourer), [Titan Slime](/en/0.29.6/families/slime/slime-juggernaut), [Ravager Slime](/en/0.29.6/families/slime/slime-ravager)
+
+## Live Ember {#ember}
+
+- **Type**: Fire attack
+- **Power**: 1
+- **Recharge**: 1
+- **Range**: 2
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Magma Slime](/en/0.29.6/families/slime/slime-magma)
+
+## Rend {#rend}
+
+- **Type**: Physical attack
+- **Power**: 1.5
+- **Recharge**: 1
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Predator Spider](/en/0.29.6/families/spider/spider-predator)
+
+## Deadly Venom {#deadly-venom}
+
+- **Type**: Poison attack
+- **Power**: 1.2
+- **Recharge**: 1.3
+- **Range**: 2
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: poisons: 12% of HP per turn for 4 turns
+- **Forms**: [Venomous Spider](/en/0.29.6/families/spider/spider-venomous), [Matriarch](/en/0.29.6/families/spider/spider-matriarch)
+
+## Net {#net}
+
+- **Type**: Physical attack
+- **Power**: 0.7
+- **Recharge**: 1.4
+- **Range**: 3
+- **Area**: cross (radius 1)
+- **Targets**: enemies
+
+## Assassinate {#assassinate}
+
+- **Type**: Physical attack
+- **Power**: 2.8
+- **Recharge**: 1.9
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Phantom](/en/0.29.6/families/spider/spider-phantom)
+
+## Widow's Bite {#widow-bite}
+
+- **Type**: Physical attack
+- **Power**: 1.3
+- **Recharge**: 1.1
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: poisons: 10% of HP per turn for 3 turns
+- **Forms**: [Matriarch](/en/0.29.6/families/spider/spider-matriarch)
+
+## Corrosion {#corrosion}
+
+- **Type**: Poison attack
+- **Power**: 1.8
+- **Recharge**: 1.3
+- **Range**: 2
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: poisons: 12% of HP per turn for 4 turns
+- **Forms**: [Corrosive Slime](/en/0.29.6/families/slime/slime-corrosive)
+
+## Acid Rain {#acid-rain}
+
+- **Type**: Poison attack
+- **Power**: 1.4
+- **Recharge**: 1.5
+- **Range**: 3
+- **Area**: cross (radius 1)
+- **Targets**: enemies
+- **Effect**: poisons: 8% of HP per turn for 3 turns
+- **Forms**: [Geyser Slime](/en/0.29.6/families/slime/slime-geyser)
+
+## Magma Bolt {#magma-bolt}
+
+- **Type**: Fire attack
+- **Power**: 1.7
+- **Recharge**: 1.2
+- **Range**: 2
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Incandescent Slime](/en/0.29.6/families/slime/slime-incandescent)
+
+## Crush {#crush}
+
+- **Type**: Physical attack
+- **Power**: 2.4
+- **Recharge**: 1.6
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Crusher Slime](/en/0.29.6/families/slime/slime-crusher)
+
+## Inferno {#inferno}
+
+- **Type**: Fire attack
+- **Power**: 1.2
+- **Recharge**: 1.8
+- **Range**: 3
+- **Area**: cross (radius 2)
+- **Targets**: enemies
+- **Forms**: [Goblin Archmage](/en/0.29.6/families/goblin/goblin-archmage), [Goblin Warlock](/en/0.29.6/families/goblin/goblin-warlock)
+
+## Long Firebolt {#long-firebolt}
+
+- **Type**: Fire attack
+- **Power**: 1.6
+- **Recharge**: 1.2
+- **Range**: 4
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Goblin Archer](/en/0.29.6/families/goblin/goblin-archer), [Goblin Sharpshooter](/en/0.29.6/families/goblin/goblin-sharpshooter), [Goblin Raider](/en/0.29.6/families/goblin/goblin-raider)
+
+## Cleave {#cleave}
+
+- **Type**: Physical attack
+- **Power**: 1.8
+- **Recharge**: 1.2
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Goblin Berserker](/en/0.29.6/families/goblin/goblin-berserker), [Goblin Raider](/en/0.29.6/families/goblin/goblin-raider), [Goblin Warlord](/en/0.29.6/families/goblin/goblin-warlord)
+
+## Furious Bite {#fury-bite}
+
+- **Type**: Physical attack
+- **Power**: 1.2
+- **Recharge**: 1
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Skill**: Melee bite, stronger than usual. (melee hits ≥ 8); evolves into [Rending Fury](/en/0.29.6/moves#rending-fury)
+
+## Sharp Web {#sharp-web}
+
+- **Type**: Physical attack
+- **Power**: 1.1
+- **Recharge**: 1
+- **Range**: 3
+- **Area**: one tile
+- **Targets**: enemies
+- **Skill**: Long-range web: hits up to 3 tiles away. (ranged hits ≥ 8)
+
+## Swift Strike {#swift-strike}
+
+- **Type**: Physical attack
+- **Power**: 1.4
+- **Recharge**: 0.9
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Skill**: Fast melee strike, takes little time. (steps ≥ 25)
+
+## Pounce {#pounce}
+
+- **Type**: Physical attack
+- **Power**: 2
+- **Recharge**: 1.5
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Skill**: Devastating melee pounce, but slow to recover. (KOs ≥ 5)
+
+## Concentrated Venom {#concentrated-venom}
+
+- **Type**: Poison attack
+- **Power**: 1.1
+- **Recharge**: 1.3
+- **Range**: 2
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: poisons: 12% of HP per turn for 3 turns
+- **Skill**: Range 2 venom: deals damage over time. (poison damage dealt ≥ 1300)
+
+## Web Trap {#web-trap}
+
+- **Type**: Physical attack
+- **Power**: 0.7
+- **Recharge**: 1.4
+- **Range**: 3
+- **Area**: cross (radius 1)
+- **Targets**: enemies
+- **Skill**: Web net: hits several enemies in a cross. (ranged hits ≥ 20)
+
+## Armored Slam {#armored-slam}
+
+- **Type**: Physical attack
+- **Power**: 1.3
+- **Recharge**: 1.2
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Skill**: Carapace slam: sturdy physical melee hit. (physical damage taken ≥ 830)
+
+## Backstab {#backstab}
+
+- **Type**: Physical attack
+- **Power**: 2.4
+- **Recharge**: 1.7
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Skill**: Backstab: very high damage, high cost. (turns passed ≥ 6)
+
+## Engulf {#engulf}
+
+- **Type**: Physical attack
+- **Power**: 1.6
+- **Recharge**: 1.3
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Skill**: The gelatinous body swallows the target: heavy melee damage. (hits taken ≥ 8); evolves into [Devour](/en/0.29.6/moves#devour)
+
+## Spark {#spark}
+
+- **Type**: Fire attack
+- **Power**: 0.8
+- **Recharge**: 0.8
+- **Range**: 2
+- **Area**: one tile
+- **Targets**: enemies
+- **Skill**: Range 2 fire spark, quick and light. (fire damage dealt ≥ 550); evolves into [Flare](/en/0.29.6/moves#flare)
+
+## Screech {#screech}
+
+- **Type**: Physical attack
+- **Power**: 0.8
+- **Recharge**: 0.9
+- **Range**: 2
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Bat](/en/0.29.6/families/bat/bat), [Diving Bat](/en/0.29.6/families/bat/bat-diver), [Leathery Bat](/en/0.29.6/families/bat/bat-leathery), [Night Raider](/en/0.29.6/families/bat/bat-raider)
+
+## Swoop {#swoop}
+
+- **Type**: Physical attack
+- **Power**: 1.5
+- **Recharge**: 1
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Diving Bat](/en/0.29.6/families/bat/bat-diver)
+
+## Wind Shriek {#shriek}
+
+- **Type**: Wind attack
+- **Power**: 0.9
+- **Recharge**: 1.1
+- **Range**: 3
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: delays: wait +40% for 2 turns
+- **Forms**: [Shrieking Bat](/en/0.29.6/families/bat/bat-shrieker), [Gale Bat](/en/0.29.6/families/bat/bat-gale), [Mesmer](/en/0.29.6/families/bat/bat-mesmer)
+
+## Raid Dive {#raid-dive}
+
+- **Type**: Physical attack
+- **Power**: 2
+- **Recharge**: 1.4
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Night Raider](/en/0.29.6/families/bat/bat-raider)
+
+## Cyclone {#cyclone}
+
+- **Type**: Wind attack
+- **Power**: 1.1
+- **Recharge**: 1.4
+- **Range**: 3
+- **Area**: cross (radius 1)
+- **Targets**: enemies
+- **Forms**: [Gale Bat](/en/0.29.6/families/bat/bat-gale), [Giant Bat](/en/0.29.6/families/bat/bat-giant), [Succubus](/en/0.29.6/families/bat/bat-succubus)
+
+## Blood Bite {#blood-bite}
+
+- **Type**: Physical attack
+- **Power**: 1.4
+- **Recharge**: 1.1
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Bloodsucker](/en/0.29.6/families/bat/bat-leech), [Vampire](/en/0.29.6/families/bat/bat-vampire)
+
+## Hypnosis {#hypnosis}
+
+- **Type**: Wind attack
+- **Power**: 0.6
+- **Recharge**: 1.3
+- **Range**: 3
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: charms: attacks its own allies for 1 turns
+- **Forms**: [Mesmer](/en/0.29.6/families/bat/bat-mesmer)
+
+## Storm Dive {#storm-dive}
+
+- **Type**: Wind attack
+- **Power**: 2.2
+- **Recharge**: 1.6
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Giant Bat](/en/0.29.6/families/bat/bat-giant)
+
+## Crimson Fang {#crimson-fang}
+
+- **Type**: Physical attack
+- **Power**: 1.9
+- **Recharge**: 1.2
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Vampire](/en/0.29.6/families/bat/bat-vampire)
+
+## Seduction {#seduction}
+
+- **Type**: Wind attack
+- **Power**: 0.8
+- **Recharge**: 1.4
+- **Range**: 3
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: charms: attacks its own allies for 2 turns
+- **Forms**: [Succubus](/en/0.29.6/families/bat/bat-succubus)
+
+## Gaze {#gaze}
+
+- **Type**: Physical attack
+- **Power**: 0.9
+- **Recharge**: 1
+- **Range**: 3
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Eyeball](/en/0.29.6/families/eye/eye)
+
+## Scorching Gaze {#scorch}
+
+- **Type**: Fire attack
+- **Power**: 1.1
+- **Recharge**: 1.2
+- **Range**: 3
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: burns: 8% of HP per turn for 3 turns
+- **Forms**: [Burning Eye](/en/0.29.6/families/eye/eye-flame)
+
+## Chilling Gaze {#chill}
+
+- **Type**: Ice attack
+- **Power**: 1
+- **Recharge**: 1.2
+- **Range**: 3
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: freezes: 50% less movement for 2 turns
+- **Forms**: [Frost Eye](/en/0.29.6/families/eye/eye-frost)
+
+## Evil Eye {#hex}
+
+- **Type**: Poison attack
+- **Power**: 0.8
+- **Recharge**: 1.2
+- **Range**: 3
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: delays: wait +40% for 2 turns
+- **Forms**: [Hexing Eye](/en/0.29.6/families/eye/eye-hex)
+
+## Flame Ray {#flame-ray}
+
+- **Type**: Fire attack
+- **Power**: 1.3
+- **Recharge**: 1.5
+- **Range**: 3
+- **Area**: cross (radius 1)
+- **Targets**: enemies
+- **Effect**: burns: 10% of HP per turn for 3 turns
+- **Forms**: [Blazing Eye](/en/0.29.6/families/eye/eye-blaze)
+
+## Glacial Ray {#glacial-ray}
+
+- **Type**: Ice attack
+- **Power**: 1.4
+- **Recharge**: 1.4
+- **Range**: 3
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: freezes: 50% less movement for 2 turns
+- **Forms**: [Glacier Eye](/en/0.29.6/families/eye/eye-glacier)
+
+## Curse {#curse}
+
+- **Type**: Poison attack
+- **Power**: 1.1
+- **Recharge**: 1.3
+- **Range**: 3
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: poisons: 10% of HP per turn for 4 turns
+- **Forms**: [Jinxing Eye](/en/0.29.6/families/eye/eye-hexer)
+
+## Mind Ray {#mind-ray}
+
+- **Type**: Wind attack
+- **Power**: 0.7
+- **Recharge**: 1.3
+- **Range**: 3
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: charms: attacks its own allies for 1 turns
+- **Forms**: [Seer Eye](/en/0.29.6/families/eye/eye-seer)
+
+## Ray Storm {#ray-storm}
+
+- **Type**: Wind attack
+- **Power**: 0.9
+- **Recharge**: 1.6
+- **Range**: 3
+- **Area**: cross (radius 1)
+- **Targets**: enemies
+- **Effect**: charms: attacks its own allies for 1 turns
+- **Forms**: [Beholder](/en/0.29.6/families/eye/eye-beholder)
+
+## Absolute Zero {#absolute-zero}
+
+- **Type**: Ice attack
+- **Power**: 1.8
+- **Recharge**: 1.6
+- **Range**: 4
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: freezes: 60% less movement for 2 turns
+- **Forms**: [Rime Eye](/en/0.29.6/families/eye/eye-rime)
+
+## Doom {#doom}
+
+- **Type**: Poison attack
+- **Power**: 1.5
+- **Recharge**: 1.5
+- **Range**: 3
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: poisons: 12% of HP per turn for 4 turns
+- **Forms**: [Cursed Eye](/en/0.29.6/families/eye/eye-cursed)
+
+## Club {#club}
+
+- **Type**: Physical attack
+- **Power**: 1.2
+- **Recharge**: 1
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Orclet](/en/0.29.6/families/orc/orc)
+
+## Rock Throw {#rock-throw}
+
+- **Type**: Physical attack
+- **Power**: 0.8
+- **Recharge**: 0.9
+- **Range**: 2
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Orclet](/en/0.29.6/families/orc/orc), [Orc Brute](/en/0.29.6/families/orc/orc-brute), [Orc Warden](/en/0.29.6/families/orc/orc-warden), [Raging Orc](/en/0.29.6/families/orc/orc-raging), [Regenerating Orc](/en/0.29.6/families/orc/orc-regen), [Troll](/en/0.29.6/families/orc/orc-troll), [Berserker](/en/0.29.6/families/orc/orc-berserker)
+
+## Smash {#smash}
+
+- **Type**: Physical attack
+- **Power**: 1.7
+- **Recharge**: 1.2
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Orc Brute](/en/0.29.6/families/orc/orc-brute)
+
+## Shield Bash {#shield-bash}
+
+- **Type**: Physical attack
+- **Power**: 1.2
+- **Recharge**: 1
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Orc Warden](/en/0.29.6/families/orc/orc-warden)
+
+## Drum Blow {#drum-blow}
+
+- **Type**: Physical attack
+- **Power**: 1.3
+- **Recharge**: 1
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Orc Chanter](/en/0.29.6/families/orc/orc-chanter)
+
+## Boulder {#boulder}
+
+- **Type**: Physical attack
+- **Power**: 1
+- **Recharge**: 1.1
+- **Range**: 3
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Orc Chanter](/en/0.29.6/families/orc/orc-chanter), [Orc Bulwark](/en/0.29.6/families/orc/orc-bulwark), [Orc Captain](/en/0.29.6/families/orc/orc-captain), [Warlord](/en/0.29.6/families/orc/orc-warlord), [Ogre](/en/0.29.6/families/orc/orc-ogre), [Oni](/en/0.29.6/families/orc/orc-oni)
+
+## Frenzy {#frenzy}
+
+- **Type**: Physical attack
+- **Power**: 2
+- **Recharge**: 1.4
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Raging Orc](/en/0.29.6/families/orc/orc-raging)
+
+## Maul {#maul}
+
+- **Type**: Physical attack
+- **Power**: 1.6
+- **Recharge**: 1.2
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Regenerating Orc](/en/0.29.6/families/orc/orc-regen)
+
+## Shield Slam {#shield-slam}
+
+- **Type**: Physical attack
+- **Power**: 1.5
+- **Recharge**: 1.2
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Orc Bulwark](/en/0.29.6/families/orc/orc-bulwark)
+
+## Command Strike {#command-strike}
+
+- **Type**: Physical attack
+- **Power**: 1.6
+- **Recharge**: 1.2
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Orc Captain](/en/0.29.6/families/orc/orc-captain)
+
+## Execute {#execute}
+
+- **Type**: Physical attack
+- **Power**: 2.2
+- **Recharge**: 1.5
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Warlord](/en/0.29.6/families/orc/orc-warlord)
+
+## Ground Pound {#ground-pound}
+
+- **Type**: Physical attack
+- **Power**: 1.5
+- **Recharge**: 1.5
+- **Range**: 1
+- **Area**: cross (radius 1)
+- **Targets**: enemies
+- **Forms**: [Ogre](/en/0.29.6/families/orc/orc-ogre)
+
+## Claw Rake {#claw-rake}
+
+- **Type**: Physical attack
+- **Power**: 1.9
+- **Recharge**: 1.3
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Troll](/en/0.29.6/families/orc/orc-troll)
+
+## Thunder Club {#thunder-club}
+
+- **Type**: Wind attack
+- **Power**: 2
+- **Recharge**: 1.4
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Oni](/en/0.29.6/families/orc/orc-oni)
+
+## Massacre {#massacre}
+
+- **Type**: Physical attack
+- **Power**: 2.4
+- **Recharge**: 1.6
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Forms**: [Berserker](/en/0.29.6/families/orc/orc-berserker)
+
+## Rending Fury {#rending-fury}
+
+- **Type**: Physical attack
+- **Power**: 1.4
+- **Recharge**: 1
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: poisons: 6% of HP per turn for 3 turns
+- **Skill**: The furious bite turns venomous: a strong melee hit that also poisons.
+
+## Devour {#devour}
+
+- **Type**: Physical attack
+- **Power**: 1.8
+- **Recharge**: 1.3
+- **Range**: 1
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: delays: wait +30% for 2 turns
+- **Skill**: The target is half swallowed: strong melee damage that also slows it down.
+
+## Flare {#flare}
+
+- **Type**: Fire attack
+- **Power**: 0.9
+- **Recharge**: 0.8
+- **Range**: 2
+- **Area**: one tile
+- **Targets**: enemies
+- **Effect**: burns: 5% of HP per turn for 2 turns
+- **Skill**: The spark becomes a flare at range 2: quick, and it leaves the target burning.

@@ -1,0 +1,64 @@
+# Warlord
+
+![Warlord](/sprites/0.29.6/orc-warlord.svg)
+
+*Where it raises the banner, its ranks hold.*
+
+- **Family**: [Orclet](/en/0.29.6/families/orc/)
+- **Stage**: 4
+- **Max level**: 25
+
+## Stats (level 1)
+
+Battle values at level 1, with the stage scale and the passive applied.
+
+| Stat | Value |
+| --- | --- |
+| hp | 16,250 |
+| attack | 3,375 |
+| defense | 2,125 |
+| magic attack | 3,375 |
+| magic defense | 2,125 |
+| physical dodge | 6 |
+| magic dodge | 6 |
+| speed | 10 |
+| movement | 2 |
+
+## Resistances
+
+Multiplier on damage taken: below 1 resists, above 1 is weak.
+
+| Physical | Fire | Ice | Wind | Poison |
+| --- | --- | --- | --- | --- |
+| ×1 | ×1 | ×1 | ×1 | ×1 |
+
+## Passive
+
+[Warlord Banner](/en/0.29.6/passives#warlord-banner) — Nearby allies deal +15% damage. (attack +15% to adjacent allies)
+
+## Moves
+
+| Name | Type | Power | Recharge | Range | Area | Targets | Effect |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Execute](/en/0.29.6/moves#execute) | Physical attack | 2.2 | 1.5 | 1 | one tile | enemies | — |
+| [Boulder](/en/0.29.6/moves#boulder) | Physical attack | 1 | 1.1 | 3 | one tile | enemies | — |
+
+### Moves from earlier forms
+
+| Name | Type | Power | Recharge | Range | Area | Targets | Effect |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Command Strike](/en/0.29.6/moves#command-strike) | Physical attack | 1.6 | 1.2 | 1 | one tile | enemies | — |
+| [Frenzy](/en/0.29.6/moves#frenzy) | Physical attack | 2 | 1.4 | 1 | one tile | enemies | — |
+| [Rock Throw](/en/0.29.6/moves#rock-throw) | Physical attack | 0.8 | 0.9 | 2 | one tile | enemies | — |
+| [Drum Blow](/en/0.29.6/moves#drum-blow) | Physical attack | 1.3 | 1 | 1 | one tile | enemies | — |
+| [Smash](/en/0.29.6/moves#smash) | Physical attack | 1.7 | 1.2 | 1 | one tile | enemies | — |
+| [Club](/en/0.29.6/moves#club) | Physical attack | 1.2 | 1 | 1 | one tile | enemies | — |
+
+## How to unlock
+
+- Evolution of [Orc Captain](/en/0.29.6/families/orc/orc-captain): KOs ≥ 4, turns passed ≥ 10, level ≥ 10
+- Evolution of [Raging Orc](/en/0.29.6/families/orc/orc-raging): melee hits ≥ 18, KOs ≥ 8, level ≥ 10
+
+## Where it appears
+
+- [Floor 15](/en/0.29.6/floors#floor-15) — level 6
