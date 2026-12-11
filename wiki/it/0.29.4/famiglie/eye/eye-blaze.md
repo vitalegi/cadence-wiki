@@ -1,0 +1,63 @@
+# Occhio rovente
+
+![Occhio rovente](/sprites/0.29.4/eye-blaze.svg)
+
+*Un raggio di fiamma che si allarga dove guarda.*
+
+- **Famiglia**: [Globo oculare](/it/0.29.4/famiglie/eye/)
+- **Stadio**: 3
+- **Livello massimo**: 20
+
+## Statistiche (livello 1)
+
+Valori da battaglia a livello 1, con la scala dello stadio e la passiva applicate.
+
+| Statistica | Valore |
+| --- | --- |
+| hp | 1450 |
+| attacco | 500 |
+| difesa | 150 |
+| attacco magico | 500 |
+| difesa magica | 150 |
+| schivata fisica | 5 |
+| schivata magica | 9 |
+| velocità | 9 |
+| movimento | 1 |
+
+## Resistenze
+
+Moltiplicatore del danno subito: sotto 1 resiste, sopra 1 è debole.
+
+| Fisico | Fuoco | Ghiaccio | Vento | Veleno |
+| --- | --- | --- | --- | --- |
+| ×1,25 | ×1 | ×1 | ×1 | ×1 |
+
+## Passiva
+
+[Sguardo rovente](/it/0.29.4/passive#searing-gaze) — Danni di fuoco +15%. (danni da fuoco inflitti +15%)
+
+## Mosse
+
+| Nome | Tipo | Potenza | Ricarica | Portata | Area | Bersagli | Effetto |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Pugnalata](/it/0.29.4/mosse#stab) | Attacco fisico | 1 | 0,8 | 1 | una casella | nemici | — |
+| [Raggio di fiamma](/it/0.29.4/mosse#flame-ray) | Attacco di fuoco | 1,3 | 1,5 | 3 | croce (raggio 1) | nemici | ustiona: 10% degli hp a turno per 3 turni |
+
+### Mosse delle forme precedenti
+
+| Nome | Tipo | Potenza | Ricarica | Portata | Area | Bersagli | Effetto |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Sguardo ardente](/it/0.29.4/mosse#scorch) | Attacco di fuoco | 1,1 | 1,2 | 3 | una casella | nemici | ustiona: 8% degli hp a turno per 3 turni |
+| [Sguardo](/it/0.29.4/mosse#gaze) | Attacco fisico | 0,9 | 1 | 3 | una casella | nemici | — |
+
+## Come si sblocca
+
+- Evoluzione di [Occhio ardente](/it/0.29.4/famiglie/eye/eye-flame): colpi ad area ≥ 3, danno di fuoco dato ≥ 4000, livello ≥ 5
+
+## Evolve in
+
+- [Beholder](/it/0.29.4/famiglie/eye/eye-beholder) (colpi ad area ≥ 10, danno di fuoco dato ≥ 30000, livello ≥ 10)
+
+## Dove compare
+
+Non compare tra i nemici.
