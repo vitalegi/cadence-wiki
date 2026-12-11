@@ -1,0 +1,63 @@
+# Berserker
+
+![Berserker](/sprites/0.29.0/orc-berserker.svg)
+
+*Ogni nemico a terra lo rende più lucido, e più pericoloso.*
+
+- **Famiglia**: [Orchetto](/it/0.29.0/famiglie/orc/)
+- **Stadio**: 4
+- **Livello massimo**: 25
+
+## Statistiche (livello 1)
+
+Valori da battaglia a livello 1, con la scala dello stadio e la passiva applicate.
+
+| Statistica | Valore |
+| --- | --- |
+| hp | 15.000 |
+| attacco | 3375 |
+| difesa | 1500 |
+| attacco magico | 3375 |
+| difesa magica | 1500 |
+| schivata fisica | 7 |
+| schivata magica | 7 |
+| velocità | 11 |
+| movimento | 2 |
+
+## Resistenze
+
+Moltiplicatore del danno subito: sotto 1 resiste, sopra 1 è debole.
+
+| Fisico | Fuoco | Ghiaccio | Vento | Veleno |
+| --- | --- | --- | --- | --- |
+| ×1 | ×1 | ×1 | ×1 | ×1 |
+
+## Passiva
+
+[Ebbrezza di battaglia](/it/0.29.0/passive#battle-high) — Ogni ko cura il 15% dei PV massimi. (recupera il 15% degli hp massimi per ogni nemico mandato ko)
+
+## Mosse
+
+| Nome | Tipo | Potenza | Ricarica | Portata | Area | Bersagli | Effetto |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Massacro](/it/0.29.0/mosse#massacre) | Attacco fisico | 2,4 | 1,6 | 1 | una casella | nemici | — |
+| [Lancio di sasso](/it/0.29.0/mosse#rock-throw) | Attacco fisico | 0,8 | 0,9 | 2 | una casella | nemici | — |
+
+### Mosse delle forme precedenti
+
+| Nome | Tipo | Potenza | Ricarica | Portata | Area | Bersagli | Effetto |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Frenesia](/it/0.29.0/mosse#frenzy) | Attacco fisico | 2 | 1,4 | 1 | una casella | nemici | — |
+| [Strazio](/it/0.29.0/mosse#maul) | Attacco fisico | 1,6 | 1,2 | 1 | una casella | nemici | — |
+| [Schianto](/it/0.29.0/mosse#smash) | Attacco fisico | 1,7 | 1,2 | 1 | una casella | nemici | — |
+| [Colpo di scudo](/it/0.29.0/mosse#shield-bash) | Attacco fisico | 1,2 | 1 | 1 | una casella | nemici | — |
+| [Clava](/it/0.29.0/mosse#club) | Attacco fisico | 1,2 | 1 | 1 | una casella | nemici | — |
+
+## Come si sblocca
+
+- Evoluzione di [Orco furioso](/it/0.29.0/famiglie/orc/orc-raging): ko ≥ 12, ko con un colpo ≥ 3, livello ≥ 10
+- Evoluzione di [Orco rigenerante](/it/0.29.0/famiglie/orc/orc-regen): ko ≥ 10, hp curati ≥ 40, livello ≥ 10
+
+## Dove compare
+
+Non compare tra i nemici.

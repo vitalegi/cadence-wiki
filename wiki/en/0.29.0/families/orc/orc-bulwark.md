@@ -1,0 +1,65 @@
+# Orc Bulwark
+
+![Orc Bulwark](/sprites/0.29.0/orc-bulwark.svg)
+
+*A door with legs, and a bad temper.*
+
+- **Family**: [Orclet](/en/0.29.0/families/orc/)
+- **Stage**: 3
+- **Max level**: 20
+
+## Stats (level 1)
+
+Battle values at level 1, with the stage scale and the passive applied.
+
+| Stat | Value |
+| --- | --- |
+| hp | 3,250 |
+| attack | 500 |
+| defense | 500 |
+| magic attack | 500 |
+| magic defense | 500 |
+| physical dodge | 5 |
+| magic dodge | 5 |
+| speed | 8 |
+| movement | 2 |
+
+## Resistances
+
+Multiplier on damage taken: below 1 resists, above 1 is weak.
+
+| Physical | Fire | Ice | Wind | Poison |
+| --- | --- | --- | --- | --- |
+| ×1 | ×1 | ×1 | ×1 | ×1 |
+
+## Passive
+
+[Shield Wall](/en/0.29.0/passives#shield-wall) — Physical damage taken −15%. (physical damage taken −15%)
+
+## Moves
+
+| Name | Type | Power | Recharge | Range | Area | Targets | Effect |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Shield Slam](/en/0.29.0/moves#shield-slam) | Physical attack | 1.5 | 1.2 | 1 | one tile | enemies | — |
+| [Boulder](/en/0.29.0/moves#boulder) | Physical attack | 1 | 1.1 | 3 | one tile | enemies | — |
+
+### Moves from earlier forms
+
+| Name | Type | Power | Recharge | Range | Area | Targets | Effect |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Shield Bash](/en/0.29.0/moves#shield-bash) | Physical attack | 1.2 | 1 | 1 | one tile | enemies | — |
+| [Rock Throw](/en/0.29.0/moves#rock-throw) | Physical attack | 0.8 | 0.9 | 2 | one tile | enemies | — |
+| [Club](/en/0.29.0/moves#club) | Physical attack | 1.2 | 1 | 1 | one tile | enemies | — |
+
+## How to unlock
+
+- Evolution of [Orc Warden](/en/0.29.0/families/orc/orc-warden): hits taken ≥ 10, physical damage taken ≥ 120, level ≥ 5
+
+## Evolves into
+
+- [Ogre](/en/0.29.0/families/orc/orc-ogre) (hits taken ≥ 18, physical damage taken ≥ 240, level ≥ 10)
+- [Troll](/en/0.29.0/families/orc/orc-troll) (physical damage taken ≥ 200, HP healed ≥ 40, level ≥ 10)
+
+## Where it appears
+
+Does not appear among the enemies.
