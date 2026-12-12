@@ -1,0 +1,63 @@
+# Jinxing Eye
+
+![Jinxing Eye](/sprites/0.30.0/eye-hexer.svg)
+
+*Every glance is a small sentence.*
+
+- **Family**: [Eyeball](/en/0.30.0/families/eye/)
+- **Stage**: 3
+- **Max level**: 20
+
+## Stats (level 1)
+
+Battle values at level 1, with the stage scale and the passive applied.
+
+| Stat | Value |
+| --- | --- |
+| hp | 1,600 |
+| attack | 525 |
+| defense | 175 |
+| magic attack | 525 |
+| magic defense | 175 |
+| physical dodge | 6 |
+| magic dodge | 10 |
+| speed | 10 |
+| movement | 1 |
+
+## Resistances
+
+Multiplier on damage taken: below 1 resists, above 1 is weak.
+
+| Physical | Fire | Ice | Wind | Poison |
+| --- | --- | --- | --- | --- |
+| ×1.25 | ×1 | ×1 | ×1 | ×1 |
+
+## Passive
+
+[Malice](/en/0.30.0/passives#malice) — Poison damage +15%. (poison damage dealt +15%)
+
+## Moves
+
+| Name | Type | Power | Recharge | Range | Area | Targets | Effect |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Stab](/en/0.30.0/moves#stab) | Physical attack | 1 | 0.8 | 1 | one tile | enemies | — |
+| [Curse](/en/0.30.0/moves#curse) | Poison attack | 1.1 | 1.3 | 3 | one tile | enemies | poisons: 10% of HP per turn for 4 turns |
+
+### Moves from earlier forms
+
+| Name | Type | Power | Recharge | Range | Area | Targets | Effect |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Evil Eye](/en/0.30.0/moves#hex) | Poison attack | 0.8 | 1.2 | 3 | one tile | enemies | delays: wait +40% for 2 turns |
+| [Gaze](/en/0.30.0/moves#gaze) | Physical attack | 0.9 | 1 | 3 | one tile | enemies | — |
+
+## How to unlock
+
+- Evolution of [Hexing Eye](/en/0.30.0/families/eye/eye-hex): ranged hits ≥ 10, poison damage dealt ≥ 3700, level ≥ 5
+
+## Evolves into
+
+- [Cursed Eye](/en/0.30.0/families/eye/eye-cursed) (KOs ≥ 4, poison damage dealt ≥ 34000, level ≥ 10)
+
+## Where it appears
+
+Does not appear among the enemies.

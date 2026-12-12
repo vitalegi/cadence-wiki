@@ -1,0 +1,67 @@
+# Regenerating Orc
+
+![Regenerating Orc](/sprites/0.30.0/orc-regen.svg)
+
+*Wounds close faster than they open.*
+
+- **Family**: [Orclet](/en/0.30.0/families/orc/)
+- **Stage**: 3
+- **Max level**: 20
+
+## Stats (level 1)
+
+Battle values at level 1, with the stage scale and the passive applied.
+
+| Stat | Value |
+| --- | --- |
+| hp | 2,750 |
+| attack | 525 |
+| defense | 400 |
+| magic attack | 525 |
+| magic defense | 400 |
+| physical dodge | 5 |
+| magic dodge | 5 |
+| speed | 9 |
+| movement | 2 |
+
+## Resistances
+
+Multiplier on damage taken: below 1 resists, above 1 is weak.
+
+| Physical | Fire | Ice | Wind | Poison |
+| --- | --- | --- | --- | --- |
+| ×1 | ×1 | ×1 | ×1 | ×1 |
+
+## Passive
+
+[Slow Healing](/en/0.30.0/passives#slow-heal) — Recovers 8% of HP every turn. (recovers 8% of HP every turn)
+
+## Moves
+
+| Name | Type | Power | Recharge | Range | Area | Targets | Effect |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Maul](/en/0.30.0/moves#maul) | Physical attack | 1.6 | 1.2 | 1 | one tile | enemies | — |
+| [Rock Throw](/en/0.30.0/moves#rock-throw) | Physical attack | 0.8 | 0.9 | 2 | one tile | enemies | — |
+
+### Moves from earlier forms
+
+| Name | Type | Power | Recharge | Range | Area | Targets | Effect |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Smash](/en/0.30.0/moves#smash) | Physical attack | 1.7 | 1.2 | 1 | one tile | enemies | — |
+| [Shield Bash](/en/0.30.0/moves#shield-bash) | Physical attack | 1.2 | 1 | 1 | one tile | enemies | — |
+| [Club](/en/0.30.0/moves#club) | Physical attack | 1.2 | 1 | 1 | one tile | enemies | — |
+
+## How to unlock
+
+- Evolution of [Orc Brute](/en/0.30.0/families/orc/orc-brute): melee hits ≥ 8, hits taken ≥ 6, level ≥ 5
+- Evolution of [Orc Warden](/en/0.30.0/families/orc/orc-warden): melee hits ≥ 6, hits taken ≥ 10, level ≥ 5
+
+## Evolves into
+
+- [Troll](/en/0.30.0/families/orc/orc-troll) (hits taken ≥ 18, HP healed ≥ 60, level ≥ 10)
+- [Oni](/en/0.30.0/families/orc/orc-oni) (KOs ≥ 6, wind damage dealt ≥ 11000, level ≥ 10)
+- [Berserker](/en/0.30.0/families/orc/orc-berserker) (KOs ≥ 10, HP healed ≥ 40, level ≥ 10)
+
+## Where it appears
+
+Does not appear among the enemies.

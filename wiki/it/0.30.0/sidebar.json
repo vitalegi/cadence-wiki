@@ -1,0 +1,362 @@
+[
+  {
+    "text": "Famiglie",
+    "link": "/it/0.30.0/famiglie/",
+    "items": [
+      {
+        "text": "Slime",
+        "link": "/it/0.30.0/famiglie/slime/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Slime",
+            "link": "/it/0.30.0/famiglie/slime/slime"
+          },
+          {
+            "text": "Slime colosso",
+            "link": "/it/0.30.0/famiglie/slime/slime-colossus"
+          },
+          {
+            "text": "Slime acido",
+            "link": "/it/0.30.0/famiglie/slime/slime-acid"
+          },
+          {
+            "text": "Slime divoratore",
+            "link": "/it/0.30.0/famiglie/slime/slime-devourer"
+          },
+          {
+            "text": "Slime baluardo",
+            "link": "/it/0.30.0/famiglie/slime/slime-bulwark"
+          },
+          {
+            "text": "Slime titano",
+            "link": "/it/0.30.0/famiglie/slime/slime-juggernaut"
+          },
+          {
+            "text": "Slime corrosivo",
+            "link": "/it/0.30.0/famiglie/slime/slime-corrosive"
+          },
+          {
+            "text": "Slime geyser",
+            "link": "/it/0.30.0/famiglie/slime/slime-geyser"
+          },
+          {
+            "text": "Slime magmatico",
+            "link": "/it/0.30.0/famiglie/slime/slime-magma"
+          },
+          {
+            "text": "Slime incandescente",
+            "link": "/it/0.30.0/famiglie/slime/slime-incandescent"
+          },
+          {
+            "text": "Slime devastatore",
+            "link": "/it/0.30.0/famiglie/slime/slime-ravager"
+          },
+          {
+            "text": "Slime frantumatore",
+            "link": "/it/0.30.0/famiglie/slime/slime-crusher"
+          }
+        ]
+      },
+      {
+        "text": "Ragno",
+        "link": "/it/0.30.0/famiglie/spider/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Ragno",
+            "link": "/it/0.30.0/famiglie/spider/spider"
+          },
+          {
+            "text": "Ragno cacciatore",
+            "link": "/it/0.30.0/famiglie/spider/spider-hunter"
+          },
+          {
+            "text": "Ragno tessitore",
+            "link": "/it/0.30.0/famiglie/spider/spider-weaver"
+          },
+          {
+            "text": "Ragno corazzato",
+            "link": "/it/0.30.0/famiglie/spider/spider-armored"
+          },
+          {
+            "text": "Ragno imboscatore",
+            "link": "/it/0.30.0/famiglie/spider/spider-ambusher"
+          },
+          {
+            "text": "Ragno predatore",
+            "link": "/it/0.30.0/famiglie/spider/spider-predator"
+          },
+          {
+            "text": "Ragno velenoso",
+            "link": "/it/0.30.0/famiglie/spider/spider-venomous"
+          },
+          {
+            "text": "Ragno fortezza",
+            "link": "/it/0.30.0/famiglie/spider/spider-fortress"
+          },
+          {
+            "text": "Matriarca",
+            "link": "/it/0.30.0/famiglie/spider/spider-matriarch"
+          },
+          {
+            "text": "Baluardo di chitina",
+            "link": "/it/0.30.0/famiglie/spider/spider-juggernaut"
+          },
+          {
+            "text": "Fantasma",
+            "link": "/it/0.30.0/famiglie/spider/spider-phantom"
+          }
+        ]
+      },
+      {
+        "text": "Goblin",
+        "link": "/it/0.30.0/famiglie/goblin/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Goblin",
+            "link": "/it/0.30.0/famiglie/goblin/goblin"
+          },
+          {
+            "text": "Goblin piromante",
+            "link": "/it/0.30.0/famiglie/goblin/goblin-pyromancer"
+          },
+          {
+            "text": "Goblin arciere",
+            "link": "/it/0.30.0/famiglie/goblin/goblin-archer"
+          },
+          {
+            "text": "Goblin guerriero",
+            "link": "/it/0.30.0/famiglie/goblin/goblin-warrior"
+          },
+          {
+            "text": "Goblin arcimago",
+            "link": "/it/0.30.0/famiglie/goblin/goblin-archmage"
+          },
+          {
+            "text": "Goblin tiratore scelto",
+            "link": "/it/0.30.0/famiglie/goblin/goblin-sharpshooter"
+          },
+          {
+            "text": "Goblin campione",
+            "link": "/it/0.30.0/famiglie/goblin/goblin-champion"
+          },
+          {
+            "text": "Goblin berserker",
+            "link": "/it/0.30.0/famiglie/goblin/goblin-berserker"
+          },
+          {
+            "text": "Goblin stregone",
+            "link": "/it/0.30.0/famiglie/goblin/goblin-warlock"
+          },
+          {
+            "text": "Goblin predone",
+            "link": "/it/0.30.0/famiglie/goblin/goblin-raider"
+          },
+          {
+            "text": "Goblin condottiero",
+            "link": "/it/0.30.0/famiglie/goblin/goblin-warlord"
+          },
+          {
+            "text": "Goblin sciamano",
+            "link": "/it/0.30.0/famiglie/goblin/goblin-shaman"
+          },
+          {
+            "text": "Goblin guaritore",
+            "link": "/it/0.30.0/famiglie/goblin/goblin-healer"
+          },
+          {
+            "text": "Goblin purificatore",
+            "link": "/it/0.30.0/famiglie/goblin/goblin-purifier"
+          },
+          {
+            "text": "Goblin sommo sciamano",
+            "link": "/it/0.30.0/famiglie/goblin/goblin-archshaman"
+          }
+        ]
+      },
+      {
+        "text": "Pipistrello",
+        "link": "/it/0.30.0/famiglie/bat/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Pipistrello",
+            "link": "/it/0.30.0/famiglie/bat/bat"
+          },
+          {
+            "text": "Pipistrello picchiatore",
+            "link": "/it/0.30.0/famiglie/bat/bat-diver"
+          },
+          {
+            "text": "Pipistrello stridulo",
+            "link": "/it/0.30.0/famiglie/bat/bat-shrieker"
+          },
+          {
+            "text": "Pipistrello coriaceo",
+            "link": "/it/0.30.0/famiglie/bat/bat-leathery"
+          },
+          {
+            "text": "Incursore notturno",
+            "link": "/it/0.30.0/famiglie/bat/bat-raider"
+          },
+          {
+            "text": "Pipistrello del vento",
+            "link": "/it/0.30.0/famiglie/bat/bat-gale"
+          },
+          {
+            "text": "Succhiasangue",
+            "link": "/it/0.30.0/famiglie/bat/bat-leech"
+          },
+          {
+            "text": "Ipnotico",
+            "link": "/it/0.30.0/famiglie/bat/bat-mesmer"
+          },
+          {
+            "text": "Pipistrello gigante",
+            "link": "/it/0.30.0/famiglie/bat/bat-giant"
+          },
+          {
+            "text": "Vampiro",
+            "link": "/it/0.30.0/famiglie/bat/bat-vampire"
+          },
+          {
+            "text": "Succubus",
+            "link": "/it/0.30.0/famiglie/bat/bat-succubus"
+          }
+        ]
+      },
+      {
+        "text": "Globo oculare",
+        "link": "/it/0.30.0/famiglie/eye/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Globo oculare",
+            "link": "/it/0.30.0/famiglie/eye/eye"
+          },
+          {
+            "text": "Occhio ardente",
+            "link": "/it/0.30.0/famiglie/eye/eye-flame"
+          },
+          {
+            "text": "Occhio glaciale",
+            "link": "/it/0.30.0/famiglie/eye/eye-frost"
+          },
+          {
+            "text": "Occhio del malocchio",
+            "link": "/it/0.30.0/famiglie/eye/eye-hex"
+          },
+          {
+            "text": "Occhio rovente",
+            "link": "/it/0.30.0/famiglie/eye/eye-blaze"
+          },
+          {
+            "text": "Occhio di ghiacciaio",
+            "link": "/it/0.30.0/famiglie/eye/eye-glacier"
+          },
+          {
+            "text": "Occhio iettatore",
+            "link": "/it/0.30.0/famiglie/eye/eye-hexer"
+          },
+          {
+            "text": "Occhio veggente",
+            "link": "/it/0.30.0/famiglie/eye/eye-seer"
+          },
+          {
+            "text": "Beholder",
+            "link": "/it/0.30.0/famiglie/eye/eye-beholder"
+          },
+          {
+            "text": "Occhio del gelo",
+            "link": "/it/0.30.0/famiglie/eye/eye-rime"
+          },
+          {
+            "text": "Occhio maledetto",
+            "link": "/it/0.30.0/famiglie/eye/eye-cursed"
+          }
+        ]
+      },
+      {
+        "text": "Orchetto",
+        "link": "/it/0.30.0/famiglie/orc/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Orchetto",
+            "link": "/it/0.30.0/famiglie/orc/orc"
+          },
+          {
+            "text": "Orco bruto",
+            "link": "/it/0.30.0/famiglie/orc/orc-brute"
+          },
+          {
+            "text": "Orco guardiano",
+            "link": "/it/0.30.0/famiglie/orc/orc-warden"
+          },
+          {
+            "text": "Orco araldo",
+            "link": "/it/0.30.0/famiglie/orc/orc-chanter"
+          },
+          {
+            "text": "Orco furioso",
+            "link": "/it/0.30.0/famiglie/orc/orc-raging"
+          },
+          {
+            "text": "Orco rigenerante",
+            "link": "/it/0.30.0/famiglie/orc/orc-regen"
+          },
+          {
+            "text": "Orco baluardo",
+            "link": "/it/0.30.0/famiglie/orc/orc-bulwark"
+          },
+          {
+            "text": "Capitano orco",
+            "link": "/it/0.30.0/famiglie/orc/orc-captain"
+          },
+          {
+            "text": "Signore della guerra",
+            "link": "/it/0.30.0/famiglie/orc/orc-warlord"
+          },
+          {
+            "text": "Ogre",
+            "link": "/it/0.30.0/famiglie/orc/orc-ogre"
+          },
+          {
+            "text": "Troll",
+            "link": "/it/0.30.0/famiglie/orc/orc-troll"
+          },
+          {
+            "text": "Oni",
+            "link": "/it/0.30.0/famiglie/orc/orc-oni"
+          },
+          {
+            "text": "Berserker",
+            "link": "/it/0.30.0/famiglie/orc/orc-berserker"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Mosse",
+    "link": "/it/0.30.0/mosse"
+  },
+  {
+    "text": "Passive",
+    "link": "/it/0.30.0/passive"
+  },
+  {
+    "text": "Titoli",
+    "link": "/it/0.30.0/titoli"
+  },
+  {
+    "text": "Piani",
+    "link": "/it/0.30.0/piani"
+  },
+  {
+    "text": "Novità",
+    "link": "/it/0.30.0/novita"
+  }
+]

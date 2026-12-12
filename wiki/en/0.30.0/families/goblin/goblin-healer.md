@@ -1,0 +1,68 @@
+# Goblin healer
+
+![Goblin healer](/sprites/0.30.0/goblin-healer.svg)
+
+*Its healing reaches the whole squad, like a warm rain.*
+
+- **Family**: [Goblin](/en/0.30.0/families/goblin/)
+- **Stage**: 3
+- **Max level**: 20
+
+## Stats (level 1)
+
+Battle values at level 1, with the stage scale and the passive applied.
+
+| Stat | Value |
+| --- | --- |
+| hp | 2,050 |
+| attack | 500 |
+| defense | 250 |
+| magic attack | 600 |
+| magic defense | 450 |
+| physical dodge | 8 |
+| magic dodge | 12 |
+| speed | 13 |
+| movement | 2 |
+
+## Resistances
+
+Multiplier on damage taken: below 1 resists, above 1 is weak.
+
+| Physical | Fire | Ice | Wind | Poison |
+| --- | --- | --- | --- | --- |
+| ×1 | ×0.75 | ×1 | ×1 | ×1.25 |
+
+## Passive
+
+[Healing aura](/en/0.30.0/passives#healing-aura) — Defense +6% to nearby allies. (defense +6% to adjacent allies)
+
+## Moves
+
+| Name | Type | Power | Recharge | Range | Area | Targets | Effect |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Stab](/en/0.30.0/moves#stab) | Physical attack | 1 | 0.8 | 1 | one tile | enemies | — |
+| [Mend](/en/0.30.0/moves#mend) | Support | — | 1.1 | 2 | one tile | allies (yourself included) | heals 25% of HP |
+| [Renewal](/en/0.30.0/moves#renewal) | Support | — | 1.4 | 3 | cross (radius 1) | allies (yourself included) | heals 15% of HP |
+
+### Moves from earlier forms
+
+| Name | Type | Power | Recharge | Range | Area | Targets | Effect |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Purify](/en/0.30.0/moves#purify) | Support | — | 0.9 | 2 | one tile | allies (yourself included) | removes all statuses |
+| [Firebolt](/en/0.30.0/moves#firebolt) | Fire attack | 1.3 | 1.1 | 2 | one tile | enemies | — |
+
+## Unlockable skills
+
+- [Spark](/en/0.30.0/moves#spark) — Range 2 fire spark, quick and light. (fire damage dealt ≥ 550; 10 levels; evolves into [Flare](/en/0.30.0/moves#flare))
+
+## How to unlock
+
+- Evolution of [Goblin shaman](/en/0.30.0/families/goblin/goblin-shaman): HP healed ≥ 900, level ≥ 5
+
+## Evolves into
+
+- [Goblin high shaman](/en/0.30.0/families/goblin/goblin-archshaman) (statuses removed ≥ 5, level ≥ 10)
+
+## Where it appears
+
+Does not appear among the enemies.
