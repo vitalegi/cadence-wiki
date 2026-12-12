@@ -1,0 +1,67 @@
+# Orco rigenerante
+
+![Orco rigenerante](/sprites/0.31.0/orc-regen.svg)
+
+*Le ferite si richiudono più in fretta di quanto si aprano.*
+
+- **Famiglia**: [Orchetto](/it/0.31.0/famiglie/orc/)
+- **Stadio**: 3
+- **Livello massimo**: 20
+
+## Statistiche (livello 1)
+
+Valori da battaglia a livello 1, con la scala dello stadio e la passiva applicate.
+
+| Statistica | Valore |
+| --- | --- |
+| hp | 2750 |
+| attacco | 525 |
+| difesa | 400 |
+| attacco magico | 525 |
+| difesa magica | 400 |
+| schivata fisica | 5 |
+| schivata magica | 5 |
+| velocità | 9 |
+| movimento | 2 |
+
+## Resistenze
+
+Moltiplicatore del danno subito: sotto 1 resiste, sopra 1 è debole.
+
+| Fisico | Fuoco | Ghiaccio | Vento | Veleno |
+| --- | --- | --- | --- | --- |
+| ×1 | ×1 | ×1 | ×1 | ×1 |
+
+## Passiva
+
+[Guarigione lenta](/it/0.31.0/passive#slow-heal) — Recupera l'8% dei PV a ogni turno. (recupera il 8% degli hp a ogni turno)
+
+## Mosse
+
+| Nome | Tipo | Potenza | Ricarica | Portata | Area | Bersagli | Effetto |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Strazio](/it/0.31.0/mosse#maul) | Attacco fisico | 1,6 | 1,2 | 1 | una casella | nemici | — |
+| [Lancio di sasso](/it/0.31.0/mosse#rock-throw) | Attacco fisico | 0,8 | 0,9 | 2 | una casella | nemici | — |
+
+### Mosse delle forme precedenti
+
+| Nome | Tipo | Potenza | Ricarica | Portata | Area | Bersagli | Effetto |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Schianto](/it/0.31.0/mosse#smash) | Attacco fisico | 1,7 | 1,2 | 1 | una casella | nemici | — |
+| [Colpo di scudo](/it/0.31.0/mosse#shield-bash) | Attacco fisico | 1,2 | 1 | 1 | una casella | nemici | — |
+| [Clava](/it/0.31.0/mosse#club) | Attacco fisico | 1,2 | 1 | 1 | una casella | nemici | — |
+
+## Come si sblocca
+
+- Evoluzione di [Orco bruto](/it/0.31.0/famiglie/orc/orc-brute): colpi in mischia ≥ 8, colpi subiti ≥ 6, livello ≥ 5
+- Evoluzione di [Orco guardiano](/it/0.31.0/famiglie/orc/orc-warden): colpi in mischia ≥ 6, colpi subiti ≥ 10, livello ≥ 5
+
+## Evolve in
+
+- [Troll](/it/0.31.0/famiglie/orc/orc-troll) (colpi subiti ≥ 18, hp curati ≥ 60, livello ≥ 10)
+- [Oni](/it/0.31.0/famiglie/orc/orc-oni) (ko ≥ 6, danno di vento dato ≥ 11000, livello ≥ 10)
+- [Berserker](/it/0.31.0/famiglie/orc/orc-berserker) (ko ≥ 10, hp curati ≥ 40, livello ≥ 10)
+
+## Dove compare
+
+Non compare tra i nemici.

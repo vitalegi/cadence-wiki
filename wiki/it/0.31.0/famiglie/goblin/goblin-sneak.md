@@ -1,0 +1,66 @@
+# Goblin furtivo
+
+![Goblin furtivo](/sprites/0.31.0/goblin-sneak.svg)
+
+*Appare alle spalle, colpisce una volta, sparisce.*
+
+- **Famiglia**: [Goblin](/it/0.31.0/famiglie/goblin/)
+- **Stadio**: 3
+- **Livello massimo**: 20
+
+## Statistiche (livello 1)
+
+Valori da battaglia a livello 1, con la scala dello stadio e la passiva applicate.
+
+| Statistica | Valore |
+| --- | --- |
+| hp | 1750 |
+| attacco | 715 |
+| difesa | 200 |
+| attacco magico | 550 |
+| difesa magica | 200 |
+| schivata fisica | 12 |
+| schivata magica | 14 |
+| velocità | 16 |
+| movimento | 3 |
+
+## Resistenze
+
+Moltiplicatore del danno subito: sotto 1 resiste, sopra 1 è debole.
+
+| Fisico | Fuoco | Ghiaccio | Vento | Veleno |
+| --- | --- | --- | --- | --- |
+| ×1 | ×0,75 | ×1 | ×1 | ×1,25 |
+
+## Passiva
+
+[Astuzia](/it/0.31.0/passive#cunning) — Attacco +10%: colpisci dove fa più male. (attacco +10%)
+
+## Mosse
+
+| Nome | Tipo | Potenza | Ricarica | Portata | Area | Bersagli | Effetto |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Pugnalata](/it/0.31.0/mosse#stab) | Attacco fisico | 1 | 0,8 | 1 | una casella | nemici | — |
+| [Colpo alla gola](/it/0.31.0/mosse#cutthroat) | Attacco fisico | 2,4 | 1,7 | 1 | una casella | nemici | — |
+
+### Mosse delle forme precedenti
+
+| Nome | Tipo | Potenza | Ricarica | Portata | Area | Bersagli | Effetto |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Dardo di fuoco](/it/0.31.0/mosse#firebolt) | Attacco di fuoco | 1,3 | 1,1 | 2 | una casella | nemici | — |
+
+## Skill sbloccabili
+
+- [Scintilla](/it/0.31.0/mosse#spark) — Scintilla di fuoco a distanza 2, rapida e leggera. (danno di fuoco dato ≥ 550; 10 livelli; evolve in [Vampata](/it/0.31.0/mosse#flare))
+
+## Come si sblocca
+
+- Evoluzione di [Goblin guerriero](/it/0.31.0/famiglie/goblin/goblin-warrior): colpi in mischia ≥ 5, ko con un colpo ≥ 2, livello ≥ 5
+
+## Evolve in
+
+- [Goblin predone](/it/0.31.0/famiglie/goblin/goblin-raider) (ko ≥ 6, ko con un colpo ≥ 2, livello ≥ 12, titolo «Assassino»)
+
+## Dove compare
+
+Non compare tra i nemici.
