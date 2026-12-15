@@ -1,0 +1,58 @@
+# Chitin Bulwark
+
+![Chitin Bulwark](/sprites/0.35.1/spider-juggernaut.svg)
+
+*It doesn't move: the others go around it, and badly.*
+
+- **Family**: [Spider](/en/0.35.1/families/spider/)
+- **Stage**: 4
+- **Max level**: 25
+
+## Stats (level 1)
+
+Battle values at level 1, with the stage scale and the passive applied.
+
+| Stat | Value |
+| --- | --- |
+| hp | 5,988 |
+| attack | 778 |
+| defense | 1,741.1 |
+| magic attack | 777 |
+| magic defense | 1,692.8 |
+| physical dodge | 410 |
+| magic dodge | 389 |
+| speed | 13 |
+| movement | 3 |
+
+## Resistances
+
+Multiplier on damage taken: below 1 resists, above 1 is weak.
+
+| Physical | Fire | Ice | Wind | Poison |
+| --- | --- | --- | --- | --- |
+| ×0.4 | ×1.4 | ×1 | ×1 | ×0.5 |
+
+## Passive
+
+[Fortress Hide](/en/0.35.1/passives#fortress-hide) — Defense +15%: blows bounce off. (defense +15%)
+
+## Moves
+
+| Name | Type | Power | Recharge | Range | Area | Targets | Effect |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Bite](/en/0.35.1/moves#bite) | Physical attack | 1.1 | 0.9 | 1 | one tile | enemies | — |
+| [Web](/en/0.35.1/moves#web) | Physical attack | 0.8 | 0.9 | 2 | one tile | enemies | — |
+
+## Unlockable skills
+
+- [Furious Bite](/en/0.35.1/moves#fury-bite) — Melee bite, stronger than usual. (melee hits ≥ 8; 10 levels; evolves into [Rending Fury](/en/0.35.1/moves#rending-fury))
+- [Sharp Web](/en/0.35.1/moves#sharp-web) — Long-range web: hits up to 3 tiles away. (ranged hits ≥ 8; 10 levels)
+- [Armored Slam](/en/0.35.1/moves#armored-slam) — Carapace slam: sturdy physical melee hit. (physical damage taken ≥ 830; 10 levels)
+
+## How to unlock
+
+- Evolution of [Fortress Spider](/en/0.35.1/families/spider/spider-fortress): physical damage taken ≥ 5100, level ≥ 12, title «Living Wall»
+
+## Where it appears
+
+- [Floor 16](/en/0.35.1/floors#cxqrr5) — level 3
