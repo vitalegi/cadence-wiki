@@ -1,6 +1,7 @@
 # Versioni
 
-- [0.39.1](/it/0.39.1/famiglie/) (più recente)
+- [0.39.2](/it/0.39.2/famiglie/) (più recente)
+- [0.39.1](/it/0.39.1/famiglie/)
 - [0.39.0](/it/0.39.0/famiglie/)
 - [0.38.2](/it/0.38.2/famiglie/)
 - [0.38.1](/it/0.38.1/famiglie/)
