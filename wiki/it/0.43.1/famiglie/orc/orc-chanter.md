@@ -1,0 +1,63 @@
+# Orco araldo
+
+![Orco araldo](/sprites/0.43.1/orc-chanter.svg)
+
+*Batte il tamburo, e gli altri picchiano a tempo.*
+
+- **Famiglia**: [Orchetto](/it/0.43.1/famiglie/orc/)
+- **Stadio**: 2
+- **Livello massimo**: 20
+
+## Statistiche (livello 1)
+
+Valori da battaglia a livello 1, con la scala dello stadio e la passiva applicate.
+
+| Statistica | Valore |
+| --- | --- |
+| hp | 424 |
+| attacco | 85 |
+| difesa | 68 |
+| attacco magico | 79 |
+| difesa magica | 66 |
+| schivata fisica | 28 |
+| schivata magica | 28 |
+| velocità | 10 |
+| movimento | 2 |
+
+## Resistenze
+
+Moltiplicatore del danno subito: sotto 1 resiste, sopra 1 è debole.
+
+| Fisico | Fuoco | Ghiaccio | Vento | Veleno |
+| --- | --- | --- | --- | --- |
+| ×1 | ×1 | ×1 | ×1 | ×1 |
+
+## Passiva
+
+[Grido di guerra](/it/0.43.1/passive#war-cry) — Gli alleati vicini infliggono +6% di danno. (attacco +6% agli alleati adiacenti)
+
+## Mosse
+
+| Nome | Tipo | Potenza | Ricarica | Portata | Area | Bersagli | Effetto |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Colpo di tamburo](/it/0.43.1/mosse#drum-blow) | Attacco fisico | 1,3 | 1 | 1 | una casella | nemici | — |
+| [Masso](/it/0.43.1/mosse#boulder) | Attacco fisico | 1 | 1,1 | 3 | una casella | nemici | — |
+
+### Mosse delle forme precedenti
+
+| Nome | Tipo | Potenza | Ricarica | Portata | Area | Bersagli | Effetto |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| [Clava](/it/0.43.1/mosse#club) | Attacco fisico | 1,2 | 1 | 1 | una casella | nemici | — |
+| [Lancio di sasso](/it/0.43.1/mosse#rock-throw) | Attacco fisico | 0,8 | 0,9 | 2 | una casella | nemici | — |
+
+## Come si sblocca
+
+- Evoluzione di [Orchetto](/it/0.43.1/famiglie/orc/orc): colpi a distanza ≥ 4, turni passati ≥ 2, livello ≥ 5
+
+## Evolve in
+
+- [Capitano orco](/it/0.43.1/famiglie/orc/orc-captain) (colpi a distanza ≥ 8, turni passati ≥ 5, livello ≥ 15)
+
+## Dove compare
+
+Non compare tra i nemici.
