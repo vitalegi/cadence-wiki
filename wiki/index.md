@@ -6,12 +6,12 @@ title: Cadence
 import { onMounted } from 'vue'
 import { withBase } from 'vitepress'
 onMounted(() => {
-  const target = navigator.language.toLowerCase().startsWith('it') ? '/it/0.47.5/famiglie/' : '/en/0.47.5/families/'
+  const target = navigator.language.toLowerCase().startsWith('it') ? '/it/0.47.6/famiglie/' : '/en/0.47.6/families/'
   window.location.replace(withBase(target))
 })
 </script>
 
 # Cadence
 
-- [Italiano](/it/0.47.5/famiglie/)
-- [English](/en/0.47.5/families/)
+- [Italiano](/it/0.47.6/famiglie/)
+- [English](/en/0.47.6/families/)
