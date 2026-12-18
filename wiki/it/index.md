@@ -1,6 +1,7 @@
 # Versioni
 
-- [0.46.4](/it/0.46.4/famiglie/) (più recente)
+- [0.47.0](/it/0.47.0/famiglie/) (più recente)
+- [0.46.4](/it/0.46.4/famiglie/)
 - [0.46.3](/it/0.46.3/famiglie/)
 - [0.46.2](/it/0.46.2/famiglie/)
 - [0.46.1](/it/0.46.1/famiglie/)
