@@ -1,6 +1,7 @@
 # Versions
 
-- [0.49.3](/en/0.49.3/families/) (latest)
+- [0.50.0](/en/0.50.0/families/) (latest)
+- [0.49.3](/en/0.49.3/families/)
 - [0.49.2](/en/0.49.2/families/)
 - [0.49.1](/en/0.49.1/families/)
 - [0.49.0](/en/0.49.0/families/)
