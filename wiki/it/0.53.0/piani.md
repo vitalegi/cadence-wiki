@@ -1,0 +1,209 @@
+# Piani
+
+## Piano 1 {#jovusa}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 1, livello 1
+- **Nemici**: [Ragno](/it/0.53.0/famiglie/spider/spider) ×2 (livello 1)
+- **Esperienza**: 7
+
+## Piano 2 {#3lb0y9}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 1, livello 1
+- **Nemici**: [Ragno](/it/0.53.0/famiglie/spider/spider) ×2 (livello 1), [Slime](/it/0.53.0/famiglie/slime/slime) (livello 1)
+- **Esperienza**: 11
+
+## Piano 3 {#kis9in}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 1, livello 1
+- **Nemici**: [Ragno](/it/0.53.0/famiglie/spider/spider) (livello 1), [Slime](/it/0.53.0/famiglie/slime/slime) (livello 1)
+- **Esperienza**: 14
+
+## Piano 4 {#r4q7mz}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 1, livello 1
+- **Nemici**: [Ragno](/it/0.53.0/famiglie/spider/spider) ×2 (livello 1), [Slime](/it/0.53.0/famiglie/slime/slime) (livello 1)
+- **Ricompensa**: [Goblin](/it/0.53.0/famiglie/goblin/goblin)
+- **Esperienza**: 11
+
+## Piano 5 {#ne8saf}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 1, livello 5
+- **Nemici**: [Ragno](/it/0.53.0/famiglie/spider/spider) ×2 (livello 6), [Slime](/it/0.53.0/famiglie/slime/slime) (livello 5)
+- **Esperienza**: 21
+
+## Piano 6 {#w5pz2q}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 1, livello 5
+- **Nemici**: [Ragno](/it/0.53.0/famiglie/spider/spider) ×2 (livello 5), [Slime](/it/0.53.0/famiglie/slime/slime) (livello 5)
+- **Esperienza**: 18
+
+## Piano 7 {#p6v1ra}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 2, livello 2
+- **Nemici**: [Slime acido](/it/0.53.0/famiglie/slime/slime-acid) (livello 6), [Ragno](/it/0.53.0/famiglie/spider/spider) (livello 10), [Goblin](/it/0.53.0/famiglie/goblin/goblin) (livello 10), [Slime](/it/0.53.0/famiglie/slime/slime) (livello 9)
+- **Esperienza**: 61
+
+## Piano 8 {#l7hm3c}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 2, livello 5
+- **Nemici**: [Goblin piromante](/it/0.53.0/famiglie/goblin/goblin-pyromancer) (livello 1), [Ragno tessitore](/it/0.53.0/famiglie/spider/spider-weaver) (livello 1), [Slime acido](/it/0.53.0/famiglie/slime/slime-acid) (livello 1)
+- **Esperienza**: 21
+
+## Piano 9 {#m8x4de}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 2, livello 4
+- **Nemici**: [Ragno tessitore](/it/0.53.0/famiglie/spider/spider-weaver) (livello 4), [Slime acido](/it/0.53.0/famiglie/slime/slime-acid) (livello 4)
+- **Esperienza**: 55
+
+## Piano 10 {#b9k0yt}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 2, livello 10
+- **Nemici**: [Goblin piromante](/it/0.53.0/famiglie/goblin/goblin-pyromancer) (livello 3), [Slime acido](/it/0.53.0/famiglie/slime/slime-acid) (livello 3), [Ragno tessitore](/it/0.53.0/famiglie/spider/spider-weaver) (livello 2)
+- **Esperienza**: 40
+
+## Piano 11 {#n3k8ud}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 2, livello 1
+- **Nemici**: [Pipistrello](/it/0.53.0/famiglie/bat/bat) ×2 (livello 5), [Pipistrello picchiatore](/it/0.53.0/famiglie/bat/bat-diver) (livello 5)
+- **Ricompensa**: [Pipistrello](/it/0.53.0/famiglie/bat/bat)
+- **Esperienza**: 23
+
+## Piano 12 {#t4w6qa}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 2, livello 3
+- **Nemici**: [Pipistrello](/it/0.53.0/famiglie/bat/bat) ×2 (livello 8), [Pipistrello picchiatore](/it/0.53.0/famiglie/bat/bat-diver) (livello 9)
+- **Esperienza**: 46
+
+## Piano 13 {#s5r9lx}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 2, livello 5
+- **Nemici**: [Pipistrello coriaceo](/it/0.53.0/famiglie/bat/bat-leathery) (livello 5), [Pipistrello stridulo](/it/0.53.0/famiglie/bat/bat-shrieker) (livello 5)
+- **Esperienza**: 39
+
+## Piano 14 {#a3c8ht}
+
+- **Scacchiera**: 9×5
+- **Squadra consigliata**: stadio 2, livello 6
+- **Nemici**: [Pipistrello coriaceo](/it/0.53.0/famiglie/bat/bat-leathery) (livello 3), [Pipistrello stridulo](/it/0.53.0/famiglie/bat/bat-shrieker) (livello 3), [Pipistrello picchiatore](/it/0.53.0/famiglie/bat/bat-diver) (livello 3), [Pipistrello](/it/0.53.0/famiglie/bat/bat) (livello 3)
+- **Esperienza**: 27
+
+## Piano 15 {#v7c2hp}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 2, livello 7
+- **Nemici**: [Pipistrello](/it/0.53.0/famiglie/bat/bat) (livello 10), [Pipistrello stridulo](/it/0.53.0/famiglie/bat/bat-shrieker) (livello 1), [Pipistrello coriaceo](/it/0.53.0/famiglie/bat/bat-leathery) (livello 1)
+- **Esperienza**: 45
+
+## Piano 16 {#e1x4mk}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 2, livello 7
+- **Nemici**: [Globo oculare](/it/0.53.0/famiglie/eye/eye) ×2 (livello 10), [Occhio glaciale](/it/0.53.0/famiglie/eye/eye-frost) (livello 12)
+- **Ricompensa**: [Globo oculare](/it/0.53.0/famiglie/eye/eye)
+- **Esperienza**: 71
+
+## Piano 17 {#f2y5nr}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 2, livello 9
+- **Nemici**: [Occhio ardente](/it/0.53.0/famiglie/eye/eye-flame) (livello 1), [Occhio del malocchio](/it/0.53.0/famiglie/eye/eye-hex) (livello 1), [Occhio glaciale](/it/0.53.0/famiglie/eye/eye-frost) (livello 1)
+- **Esperienza**: 21
+
+## Piano 18 {#x7r4fg}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 2, livello 10
+- **Nemici**: [Occhio del malocchio](/it/0.53.0/famiglie/eye/eye-hex) (livello 7), [Occhio glaciale](/it/0.53.0/famiglie/eye/eye-frost) (livello 7)
+- **Esperienza**: 56
+
+## Piano 19 {#g3z6pt}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 2, livello 11
+- **Nemici**: [Occhio del malocchio](/it/0.53.0/famiglie/eye/eye-hex) (livello 11), [Occhio ardente](/it/0.53.0/famiglie/eye/eye-flame) (livello 11)
+- **Esperienza**: 112
+
+## Piano 20 {#i5b8rw}
+
+- **Scacchiera**: 9×5
+- **Squadra consigliata**: stadio 2, livello 12
+- **Nemici**: [Occhio del malocchio](/it/0.53.0/famiglie/eye/eye-hex) (livello 7), [Occhio ardente](/it/0.53.0/famiglie/eye/eye-flame) (livello 7), [Occhio glaciale](/it/0.53.0/famiglie/eye/eye-frost) (livello 7), [Globo oculare](/it/0.53.0/famiglie/eye/eye) (livello 7)
+- **Esperienza**: 56
+
+## Piano 21 {#h4a7qv}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 2, livello 13
+- **Nemici**: [Globo oculare](/it/0.53.0/famiglie/eye/eye) (livello 10), [Occhio del malocchio](/it/0.53.0/famiglie/eye/eye-hex) (livello 6), [Occhio ardente](/it/0.53.0/famiglie/eye/eye-flame) (livello 6)
+- **Esperienza**: 63
+
+## Piano 22 {#k8d2pw}
+
+- **Scacchiera**: 5×9
+- **Squadra consigliata**: stadio 2, livello 13
+- **Nemici**: [Orco bruto](/it/0.53.0/famiglie/orc/orc-brute) (livello 6), [Orco araldo](/it/0.53.0/famiglie/orc/orc-chanter) (livello 6), [Orco guardiano](/it/0.53.0/famiglie/orc/orc-warden) (livello 6)
+- **Ricompensa**: [Orchetto](/it/0.53.0/famiglie/orc/orc)
+- **Esperienza**: 39
+
+## Piano 23 {#u6j3zc}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 2, livello 15
+- **Nemici**: [Pipistrello coriaceo](/it/0.53.0/famiglie/bat/bat-leathery) (livello 12), [Occhio ardente](/it/0.53.0/famiglie/eye/eye-flame) (livello 12), [Pipistrello stridulo](/it/0.53.0/famiglie/bat/bat-shrieker) (livello 12)
+- **Esperienza**: 111
+
+## Piano 24 {#y9n5vb}
+
+- **Scacchiera**: 5×9
+- **Squadra consigliata**: stadio 2, livello 17
+- **Nemici**: [Orco bruto](/it/0.53.0/famiglie/orc/orc-brute) (livello 16), [Orco araldo](/it/0.53.0/famiglie/orc/orc-chanter) (livello 16)
+- **Esperienza**: 245
+
+## Piano 25 {#q2m7xe}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 2, livello 20
+- **Nemici**: [Orco guardiano](/it/0.53.0/famiglie/orc/orc-warden) (livello 20), [Orco bruto](/it/0.53.0/famiglie/orc/orc-brute) (livello 6), [Orco araldo](/it/0.53.0/famiglie/orc/orc-chanter) (livello 6)
+- **Esperienza**: 149
+
+## Piano 26 {#c5h9ln}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 3, livello 1
+- **Nemici**: [Fungo velenoso](/it/0.53.0/famiglie/plant/plant-spore) (livello 20), [Ent giovane](/it/0.53.0/famiglie/plant/plant-treant) (livello 12), [Succhiasangue](/it/0.53.0/famiglie/bat/bat-leech) (livello 1)
+- **Ricompensa**: [Germoglio](/it/0.53.0/famiglie/plant/plant)
+- **Esperienza**: 146
+
+## Piano 27 {#d6j2mr}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 3, livello 3
+- **Nemici**: [Fungo velenoso](/it/0.53.0/famiglie/plant/plant-spore) ×2 (livello 20), [Succhiasangue](/it/0.53.0/famiglie/bat/bat-leech) (livello 4)
+- **Esperienza**: 209
+
+## Piano 28 {#f7k3sw}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 3, livello 5
+- **Nemici**: [Succhiasangue](/it/0.53.0/famiglie/bat/bat-leech) (livello 1), [Fungo velenoso](/it/0.53.0/famiglie/plant/plant-spore) (livello 20)
+- **Esperienza**: 109
+
+## Piano 29 {#g8m4ty}
+
+- **Scacchiera**: 5×5
+- **Squadra consigliata**: stadio 3, livello 8
+- **Nemici**: [Ent giovane](/it/0.53.0/famiglie/plant/plant-treant) (livello 20), [Fungo velenoso](/it/0.53.0/famiglie/plant/plant-spore) (livello 20), [Fiore della vita](/it/0.53.0/famiglie/plant/plant-bloom) (livello 20)
+- **Esperienza**: 320
