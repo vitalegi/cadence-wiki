@@ -1,0 +1,527 @@
+[
+  {
+    "text": "Famiglie",
+    "link": "/it/0.62.0/famiglie/",
+    "items": [
+      {
+        "text": "Slime",
+        "link": "/it/0.62.0/famiglie/slime/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Slime",
+            "link": "/it/0.62.0/famiglie/slime/slime"
+          },
+          {
+            "text": "Slime colosso",
+            "link": "/it/0.62.0/famiglie/slime/slime-colossus"
+          },
+          {
+            "text": "Slime acido",
+            "link": "/it/0.62.0/famiglie/slime/slime-acid"
+          },
+          {
+            "text": "Slime divoratore",
+            "link": "/it/0.62.0/famiglie/slime/slime-devourer"
+          },
+          {
+            "text": "Slime baluardo",
+            "link": "/it/0.62.0/famiglie/slime/slime-bulwark"
+          },
+          {
+            "text": "Slime titano",
+            "link": "/it/0.62.0/famiglie/slime/slime-juggernaut"
+          },
+          {
+            "text": "Slime corrosivo",
+            "link": "/it/0.62.0/famiglie/slime/slime-corrosive"
+          },
+          {
+            "text": "Slime geyser",
+            "link": "/it/0.62.0/famiglie/slime/slime-geyser"
+          },
+          {
+            "text": "Slime magmatico",
+            "link": "/it/0.62.0/famiglie/slime/slime-magma"
+          },
+          {
+            "text": "Slime incandescente",
+            "link": "/it/0.62.0/famiglie/slime/slime-incandescent"
+          },
+          {
+            "text": "Slime devastatore",
+            "link": "/it/0.62.0/famiglie/slime/slime-ravager"
+          },
+          {
+            "text": "Slime frantumatore",
+            "link": "/it/0.62.0/famiglie/slime/slime-crusher"
+          }
+        ]
+      },
+      {
+        "text": "Ragno",
+        "link": "/it/0.62.0/famiglie/spider/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Ragno",
+            "link": "/it/0.62.0/famiglie/spider/spider"
+          },
+          {
+            "text": "Ragno cacciatore",
+            "link": "/it/0.62.0/famiglie/spider/spider-hunter"
+          },
+          {
+            "text": "Ragno tessitore",
+            "link": "/it/0.62.0/famiglie/spider/spider-weaver"
+          },
+          {
+            "text": "Ragno corazzato",
+            "link": "/it/0.62.0/famiglie/spider/spider-armored"
+          },
+          {
+            "text": "Ragno imboscatore",
+            "link": "/it/0.62.0/famiglie/spider/spider-ambusher"
+          },
+          {
+            "text": "Ragno predatore",
+            "link": "/it/0.62.0/famiglie/spider/spider-predator"
+          },
+          {
+            "text": "Ragno velenoso",
+            "link": "/it/0.62.0/famiglie/spider/spider-venomous"
+          },
+          {
+            "text": "Ragno fortezza",
+            "link": "/it/0.62.0/famiglie/spider/spider-fortress"
+          },
+          {
+            "text": "Matriarca",
+            "link": "/it/0.62.0/famiglie/spider/spider-matriarch"
+          },
+          {
+            "text": "Baluardo di chitina",
+            "link": "/it/0.62.0/famiglie/spider/spider-juggernaut"
+          },
+          {
+            "text": "Fantasma",
+            "link": "/it/0.62.0/famiglie/spider/spider-phantom"
+          }
+        ]
+      },
+      {
+        "text": "Goblin",
+        "link": "/it/0.62.0/famiglie/goblin/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Goblin",
+            "link": "/it/0.62.0/famiglie/goblin/goblin"
+          },
+          {
+            "text": "Goblin piromante",
+            "link": "/it/0.62.0/famiglie/goblin/goblin-pyromancer"
+          },
+          {
+            "text": "Goblin guerriero",
+            "link": "/it/0.62.0/famiglie/goblin/goblin-warrior"
+          },
+          {
+            "text": "Goblin arcimago",
+            "link": "/it/0.62.0/famiglie/goblin/goblin-archmage"
+          },
+          {
+            "text": "Goblin tiratore scelto",
+            "link": "/it/0.62.0/famiglie/goblin/goblin-sharpshooter"
+          },
+          {
+            "text": "Goblin campione",
+            "link": "/it/0.62.0/famiglie/goblin/goblin-champion"
+          },
+          {
+            "text": "Goblin berserker",
+            "link": "/it/0.62.0/famiglie/goblin/goblin-berserker"
+          },
+          {
+            "text": "Goblin predatore",
+            "link": "/it/0.62.0/famiglie/goblin/goblin-predator"
+          },
+          {
+            "text": "Goblin furtivo",
+            "link": "/it/0.62.0/famiglie/goblin/goblin-sneak"
+          },
+          {
+            "text": "Goblin stregone",
+            "link": "/it/0.62.0/famiglie/goblin/goblin-warlock"
+          },
+          {
+            "text": "Goblin predone",
+            "link": "/it/0.62.0/famiglie/goblin/goblin-raider"
+          },
+          {
+            "text": "Goblin condottiero",
+            "link": "/it/0.62.0/famiglie/goblin/goblin-warlord"
+          },
+          {
+            "text": "Goblin sciamano",
+            "link": "/it/0.62.0/famiglie/goblin/goblin-shaman"
+          },
+          {
+            "text": "Goblin guaritore",
+            "link": "/it/0.62.0/famiglie/goblin/goblin-healer"
+          },
+          {
+            "text": "Goblin purificatore",
+            "link": "/it/0.62.0/famiglie/goblin/goblin-purifier"
+          },
+          {
+            "text": "Goblin sommo sciamano",
+            "link": "/it/0.62.0/famiglie/goblin/goblin-archshaman"
+          }
+        ]
+      },
+      {
+        "text": "Pipistrello",
+        "link": "/it/0.62.0/famiglie/bat/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Pipistrello",
+            "link": "/it/0.62.0/famiglie/bat/bat"
+          },
+          {
+            "text": "Pipistrello picchiatore",
+            "link": "/it/0.62.0/famiglie/bat/bat-diver"
+          },
+          {
+            "text": "Pipistrello stridulo",
+            "link": "/it/0.62.0/famiglie/bat/bat-shrieker"
+          },
+          {
+            "text": "Pipistrello coriaceo",
+            "link": "/it/0.62.0/famiglie/bat/bat-leathery"
+          },
+          {
+            "text": "Incursore notturno",
+            "link": "/it/0.62.0/famiglie/bat/bat-raider"
+          },
+          {
+            "text": "Pipistrello del vento",
+            "link": "/it/0.62.0/famiglie/bat/bat-gale"
+          },
+          {
+            "text": "Succhiasangue",
+            "link": "/it/0.62.0/famiglie/bat/bat-leech"
+          },
+          {
+            "text": "Ipnotico",
+            "link": "/it/0.62.0/famiglie/bat/bat-mesmer"
+          },
+          {
+            "text": "Pipistrello gigante",
+            "link": "/it/0.62.0/famiglie/bat/bat-giant"
+          },
+          {
+            "text": "Vampiro",
+            "link": "/it/0.62.0/famiglie/bat/bat-vampire"
+          },
+          {
+            "text": "Succubus",
+            "link": "/it/0.62.0/famiglie/bat/bat-succubus"
+          }
+        ]
+      },
+      {
+        "text": "Globo oculare",
+        "link": "/it/0.62.0/famiglie/eye/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Globo oculare",
+            "link": "/it/0.62.0/famiglie/eye/eye"
+          },
+          {
+            "text": "Occhio ardente",
+            "link": "/it/0.62.0/famiglie/eye/eye-flame"
+          },
+          {
+            "text": "Occhio glaciale",
+            "link": "/it/0.62.0/famiglie/eye/eye-frost"
+          },
+          {
+            "text": "Occhio del malocchio",
+            "link": "/it/0.62.0/famiglie/eye/eye-hex"
+          },
+          {
+            "text": "Occhio rovente",
+            "link": "/it/0.62.0/famiglie/eye/eye-blaze"
+          },
+          {
+            "text": "Occhio di ghiacciaio",
+            "link": "/it/0.62.0/famiglie/eye/eye-glacier"
+          },
+          {
+            "text": "Occhio iettatore",
+            "link": "/it/0.62.0/famiglie/eye/eye-hexer"
+          },
+          {
+            "text": "Occhio veggente",
+            "link": "/it/0.62.0/famiglie/eye/eye-seer"
+          },
+          {
+            "text": "Beholder",
+            "link": "/it/0.62.0/famiglie/eye/eye-beholder"
+          },
+          {
+            "text": "Occhio del gelo",
+            "link": "/it/0.62.0/famiglie/eye/eye-rime"
+          },
+          {
+            "text": "Occhio maledetto",
+            "link": "/it/0.62.0/famiglie/eye/eye-cursed"
+          }
+        ]
+      },
+      {
+        "text": "Orchetto",
+        "link": "/it/0.62.0/famiglie/orc/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Orchetto",
+            "link": "/it/0.62.0/famiglie/orc/orc"
+          },
+          {
+            "text": "Orco bruto",
+            "link": "/it/0.62.0/famiglie/orc/orc-brute"
+          },
+          {
+            "text": "Orco guardiano",
+            "link": "/it/0.62.0/famiglie/orc/orc-warden"
+          },
+          {
+            "text": "Orco araldo",
+            "link": "/it/0.62.0/famiglie/orc/orc-chanter"
+          },
+          {
+            "text": "Orco furioso",
+            "link": "/it/0.62.0/famiglie/orc/orc-raging"
+          },
+          {
+            "text": "Orco rigenerante",
+            "link": "/it/0.62.0/famiglie/orc/orc-regen"
+          },
+          {
+            "text": "Orco baluardo",
+            "link": "/it/0.62.0/famiglie/orc/orc-bulwark"
+          },
+          {
+            "text": "Capitano orco",
+            "link": "/it/0.62.0/famiglie/orc/orc-captain"
+          },
+          {
+            "text": "Signore della guerra",
+            "link": "/it/0.62.0/famiglie/orc/orc-warlord"
+          },
+          {
+            "text": "Ogre",
+            "link": "/it/0.62.0/famiglie/orc/orc-ogre"
+          },
+          {
+            "text": "Troll",
+            "link": "/it/0.62.0/famiglie/orc/orc-troll"
+          },
+          {
+            "text": "Oni",
+            "link": "/it/0.62.0/famiglie/orc/orc-oni"
+          },
+          {
+            "text": "Berserker",
+            "link": "/it/0.62.0/famiglie/orc/orc-berserker"
+          }
+        ]
+      },
+      {
+        "text": "Germoglio",
+        "link": "/it/0.62.0/famiglie/plant/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Germoglio",
+            "link": "/it/0.62.0/famiglie/plant/plant"
+          },
+          {
+            "text": "Ent giovane",
+            "link": "/it/0.62.0/famiglie/plant/plant-treant"
+          },
+          {
+            "text": "Fiore della vita",
+            "link": "/it/0.62.0/famiglie/plant/plant-bloom"
+          },
+          {
+            "text": "Fungo velenoso",
+            "link": "/it/0.62.0/famiglie/plant/plant-spore"
+          }
+        ]
+      },
+      {
+        "text": "Folletto",
+        "link": "/it/0.62.0/famiglie/fairy/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Folletto",
+            "link": "/it/0.62.0/famiglie/fairy/fairy"
+          },
+          {
+            "text": "Fata custode",
+            "link": "/it/0.62.0/famiglie/fairy/fairy-warden"
+          },
+          {
+            "text": "Fata del tempo",
+            "link": "/it/0.62.0/famiglie/fairy/fairy-chrono"
+          },
+          {
+            "text": "Fata arciera",
+            "link": "/it/0.62.0/famiglie/fairy/fairy-archer"
+          }
+        ]
+      },
+      {
+        "text": "Scheletro",
+        "link": "/it/0.62.0/famiglie/undead/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Scheletro",
+            "link": "/it/0.62.0/famiglie/undead/undead"
+          },
+          {
+            "text": "Cavaliere scheletro",
+            "link": "/it/0.62.0/famiglie/undead/undead-knight"
+          },
+          {
+            "text": "Negromante",
+            "link": "/it/0.62.0/famiglie/undead/undead-necro"
+          },
+          {
+            "text": "Spettro",
+            "link": "/it/0.62.0/famiglie/undead/undead-wraith"
+          }
+        ]
+      },
+      {
+        "text": "Imp",
+        "link": "/it/0.62.0/famiglie/devil/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Imp",
+            "link": "/it/0.62.0/famiglie/devil/devil"
+          },
+          {
+            "text": "Diavolo infernale",
+            "link": "/it/0.62.0/famiglie/devil/devil-flame"
+          },
+          {
+            "text": "Cavaliere infernale",
+            "link": "/it/0.62.0/famiglie/devil/devil-knight"
+          },
+          {
+            "text": "Ingannatore",
+            "link": "/it/0.62.0/famiglie/devil/devil-trickster"
+          }
+        ]
+      },
+      {
+        "text": "Spirito minore",
+        "link": "/it/0.62.0/famiglie/yokai/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Spirito minore",
+            "link": "/it/0.62.0/famiglie/yokai/yokai"
+          },
+          {
+            "text": "Tengu",
+            "link": "/it/0.62.0/famiglie/yokai/yokai-tengu"
+          },
+          {
+            "text": "Kitsune",
+            "link": "/it/0.62.0/famiglie/yokai/yokai-kitsune"
+          },
+          {
+            "text": "Kappa",
+            "link": "/it/0.62.0/famiglie/yokai/yokai-kappa"
+          }
+        ]
+      },
+      {
+        "text": "Lupo",
+        "link": "/it/0.62.0/famiglie/wolf/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Lupo",
+            "link": "/it/0.62.0/famiglie/wolf/wolf"
+          },
+          {
+            "text": "Lupo alfa",
+            "link": "/it/0.62.0/famiglie/wolf/wolf-alpha"
+          },
+          {
+            "text": "Lupo cacciatore",
+            "link": "/it/0.62.0/famiglie/wolf/wolf-hunter"
+          },
+          {
+            "text": "Lupo terribile",
+            "link": "/it/0.62.0/famiglie/wolf/wolf-dire"
+          }
+        ]
+      },
+      {
+        "text": "Draghetto",
+        "link": "/it/0.62.0/famiglie/dragon/",
+        "collapsed": true,
+        "items": [
+          {
+            "text": "Draghetto",
+            "link": "/it/0.62.0/famiglie/dragon/dragon"
+          },
+          {
+            "text": "Drago di fuoco",
+            "link": "/it/0.62.0/famiglie/dragon/dragon-fire"
+          },
+          {
+            "text": "Drago corazzato",
+            "link": "/it/0.62.0/famiglie/dragon/dragon-armored"
+          },
+          {
+            "text": "Drago della tempesta",
+            "link": "/it/0.62.0/famiglie/dragon/dragon-storm"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "text": "Mosse",
+    "link": "/it/0.62.0/mosse"
+  },
+  {
+    "text": "Passive",
+    "link": "/it/0.62.0/passive"
+  },
+  {
+    "text": "Titoli",
+    "link": "/it/0.62.0/titoli"
+  },
+  {
+    "text": "Piani",
+    "link": "/it/0.62.0/piani"
+  },
+  {
+    "text": "Novità",
+    "link": "/it/0.62.0/novita"
+  }
+]
